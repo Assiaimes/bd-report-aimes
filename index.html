@@ -403,7 +403,7 @@ tr.normal .ag-priority{background:var(--ok)}
 .tl-page-sub{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2);margin-bottom:40px}
 
 .master-gantt{background:var(--paper);border:1px solid var(--line-strong);box-shadow:var(--shadow);overflow-x:auto;border-radius:2px}
-.mg-row{display:grid;grid-template-columns:280px 1fr;border-bottom:1px solid var(--line);min-height:62px;min-width:4380px}
+.mg-row{display:grid;grid-template-columns:280px 1fr;border-bottom:1px solid var(--line);min-height:62px;min-width:4580px}
 .mg-row.month-band{min-height:28px;background:var(--ink);color:var(--accent);border-bottom:1px solid rgba(255,255,255,.15)}
 .mg-row.month-band .mg-cell-name{border-right-color:rgba(255,255,255,.1);padding:0;background:var(--ink)}
 .mg-month-row{position:relative;height:28px}
@@ -419,7 +419,7 @@ tr.normal .ag-priority{background:var(--ok)}
 .mg-value{color:var(--accent-deep);font-weight:600}
 .mg-flag{color:var(--stall);font-style:italic;text-transform:none;letter-spacing:0;font-size:9px}
 .mg-ext{display:inline-block;background:rgba(214,139,58,.16);color:#8a5a1f;font-size:8.5px;padding:1px 6px;border-radius:2px;letter-spacing:.03em;text-transform:none;font-weight:600}
-.mg-cell-tl{position:relative;display:grid;grid-template-columns:repeat(42,1fr);min-width:4100px}
+.mg-cell-tl{position:relative;display:grid;grid-template-columns:repeat(44,1fr);min-width:4300px}
 .mg-row.head .mg-cell-tl > div{padding:14px 0;text-align:center;border-right:1px solid rgba(255,255,255,.1);font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.1em;cursor:pointer;transition:background .15s}
 .mg-row.head .mg-cell-tl > div:hover{background:rgba(200,169,81,.18)}
 .mg-row.head .mg-cell-tl > div:last-child{border-right:none}
@@ -847,7 +847,7 @@ tr.fu-red .fu-chip{background:var(--urgent)} tr.fu-amber .fu-chip{background:var
   <div class="topnav">
     <div class="nav-brand"><svg class="aimes-logo" viewBox="0 0 445.74 106.04" role="img" aria-label="Aimes" fill="currentColor"><path d="M40.51,28.87h13.44l22.29,59.59h-13.6l-4.51-13.27h-22.29l-4.67,13.27h-13.27l22.62-59.59ZM39.25,65.43h15.44l-7.51-21.87h-.17l-7.76,21.87Z"/><path d="M107.97,38.64h-11.85v-9.76h11.85v9.76ZM96.12,45.31h11.85v43.15h-11.85v-43.15Z"/><path d="M127.86,45.31h11.18v5.84h.17c3.09-4.42,7.6-7.01,13.19-7.01s10.27,2,12.6,7.18c2.5-3.76,7.01-7.18,13.02-7.18,9.18,0,15.77,4.26,15.77,15.44v28.88h-11.85v-24.46c0-5.76-.5-10.52-7.26-10.52s-7.93,5.51-7.93,10.93v24.04h-11.85v-24.21c0-5.01.33-10.77-7.18-10.77-2.34,0-8.01,1.5-8.01,9.93v25.04h-11.85v-43.15Z"/><path d="M225.62,68.6c.33,7.51,4.01,10.93,10.6,10.93,4.76,0,8.6-2.92,9.35-5.59h10.43c-3.34,10.18-10.43,14.52-20.2,14.52-13.6,0-22.04-9.35-22.04-22.7s8.93-22.79,22.04-22.79c14.69,0,21.78,12.35,20.95,25.62h-31.13ZM244.9,61.09c-1.08-6.01-3.67-9.18-9.43-9.18-7.51,0-9.68,5.84-9.85,9.18h19.28Z"/><path d="M287.97,73.28c.08,5.18,4.42,7.26,9.1,7.26,3.42,0,7.76-1.34,7.76-5.51,0-3.59-4.92-4.84-13.44-6.68-6.84-1.5-13.69-3.92-13.69-11.52,0-11.02,9.51-13.86,18.78-13.86s18.11,3.17,19.03,13.77h-11.27c-.33-4.59-3.84-5.84-8.1-5.84-2.67,0-6.59.5-6.59,4.01,0,4.26,6.68,4.84,13.44,6.43,6.93,1.59,13.69,4.09,13.69,12.1,0,11.35-9.85,15.02-19.7,15.02s-19.78-3.76-20.28-15.19h11.27Z"/><path d="M429.06,21.29c0,5.49-4.45,9.94-9.94,9.94s-9.94-4.45-9.94-9.94,4.45-9.94,9.94-9.94,9.94,4.45,9.94,9.94Z"/><circle cx="386.3" cy="58.63" r="29.83"/></svg></div>
     <div class="nav-tabs">
-      <button class="nav-tab active" data-page="reports">Reports <span class="badge">43</span></button>
+      <button class="nav-tab active" data-page="reports">Reports <span class="badge">44</span></button>
       <button class="nav-tab" data-page="timelines">Timelines</button>
       <button class="nav-tab" data-page="overall">Overall Data</button>
       <button class="nav-tab" data-page="finance">Finance</button>
@@ -866,7 +866,7 @@ tr.fu-red .fu-chip{background:var(--urgent)} tr.fu-amber .fu-chip{background:var
         <span class="report-bar-label">Viewing</span>
         <div class="report-selector" id="selector">
           <button class="selector-trigger" id="trigger">
-            <span class="trigger-num" id="triggerNum">N° 43</span>
+            <span class="trigger-num" id="triggerNum">N° 45</span>
             <span class="trigger-text" id="triggerText">27 Sep – 1 Oct 2026 · Latest</span>
           </button>
           <div class="selector-menu" id="selectorMenu"></div>
@@ -889,7 +889,7 @@ tr.fu-red .fu-chip{background:var(--urgent)} tr.fu-amber .fu-chip{background:var
 
   <div class="page" data-page="timelines">
     <h1 class="tl-page-title">Project <em>Lifecycles</em></h1>
-    <p class="tl-page-sub">Submission cadence · 4 Jan – 19 Nov 2026 · 43 reporting weeks (W02 missing)</p>
+    <p class="tl-page-sub">Submission cadence · 4 Jan – 26 Nov 2026 · 44 reporting weeks (W02 missing)</p>
 
     <div class="section">
       <div class="section-head">
@@ -1006,10 +1006,10 @@ tr.fu-red .fu-chip{background:var(--urgent)} tr.fu-amber .fu-chip{background:var
 
   <div class="page" data-page="overall">
     <h1 class="tl-page-title">Cycle <em>2026</em></h1>
-    <p class="tl-page-sub">Aggregate Performance · 4 Jan – 19 Nov · 43 weeks reporting (H1 2026 + W25–W44)</p>
+    <p class="tl-page-sub">Aggregate Performance · 4 Jan – 26 Nov · 44 weeks reporting (H1 2026 + W25–W45)</p>
 
     <div class="bignum-row">
-      <div class="bignum-cell"><span class="lbl">Total Submissions YTD</span><span class="val">38</span><span class="delta">across 43 reporting weeks · Misk revisions (31 Oct, 21 Nov) not double-counted</span></div>
+      <div class="bignum-cell"><span class="lbl">Total Submissions YTD</span><span class="val">38</span><span class="delta">across 44 reporting weeks · Misk revisions (31 Oct, 21 Nov) not double-counted</span></div>
       <div class="bignum-cell won"><span class="lbl">Wins</span><span class="val">2</span><span class="delta">5.3% · Red Sea + Abu Dhabi — awarded</span></div>
       <div class="bignum-cell lost"><span class="lbl">Losses</span><span class="val">13</span><span class="delta">34.2% loss rate · last: W44 26_396 NPUAE (price ~3× winner)</span></div>
       <div class="bignum-cell"><span class="lbl">Cancelled by client</span><span class="val">7</span><span class="delta">18.4% · Etihad, Dubai Art Residency, Vision 2030, Awareness Trips, Culinary, Banan 4, AlUla Horse</span></div>
@@ -1135,7 +1135,7 @@ tr.fu-red .fu-chip{background:var(--urgent)} tr.fu-amber .fu-chip{background:var
           <div class="funnel-step" style="background:var(--lost);width:18%"><div><div class="lbl">Lost</div></div><div style="text-align:right"><div class="val">13</div><div class="pct">34% of subs</div></div></div>
           <div class="funnel-step" style="background:var(--won);width:10%"><div><div class="lbl">Won (awarded)</div></div><div style="text-align:right"><div class="val">2</div><div class="pct">5.3% of subs</div></div></div>
         </div>
-        <p style="margin-top:18px;font-size:12px;color:var(--ink-2);font-style:italic;line-height:1.5">Conversion under pressure: 16 of 38 submissions still awaiting a decision and 7 cancelled by the client (counting rules aligned 21 Nov: cancellations shown separately, Misk revisions not double-counted · W44: no new submissions — NPUAE lost on price (~3× the winner), Misk revised TP+FP 21 Nov, Westfield Riyadh scope expanded by Cenomi; W43: no new submissions — Diriyah in post-tender clarification, four new RFPs in preparation; W42: three framework/pavilion bids in one week — Diriyah Public Art, MOWC w/ Athr, NPUAE Venice 2027; W41: Aramco Stadium + Misk revised proposal; W40: KSAAL lost on price, AWOA Rome not selected). Five submissions in five weeks (Westfield ×2, KKIA at SAR 30.8M, Villa Hegra, AlUla Rome) lift the base to 34 while 26_343 Etihad (DCAA, SAR 7.7M wtd, chased since March) is cancelled by the client, but the loss rate stays above 30% after W34 (Sikka, Dubai Youth, Al Fahidi — all without documented reasons). Aging pipeline plus undocumented losses is the pattern of the cycle.</p>
+        <p style="margin-top:18px;font-size:12px;color:var(--ink-2);font-style:italic;line-height:1.5">Conversion under pressure: 16 of 38 submissions still awaiting a decision and 7 cancelled by the client (counting rules aligned 21 Nov: cancellations shown separately, Misk revisions not double-counted · W45: no new submissions — Diriyah revised TP submitted 28 Nov, MODA advisory and the Westfield Riyadh expanded scope declined, DCAA Tender 81 confirmed with Aimes leading, new Asaan Arts Courtyard RFP; W44: no new submissions — NPUAE lost on price (~3× the winner), Misk revised TP+FP 21 Nov, Westfield Riyadh scope expanded by Cenomi; W43: no new submissions — Diriyah in post-tender clarification, four new RFPs in preparation; W42: three framework/pavilion bids in one week — Diriyah Public Art, MOWC w/ Athr, NPUAE Venice 2027; W41: Aramco Stadium + Misk revised proposal; W40: KSAAL lost on price, AWOA Rome not selected). Five submissions in five weeks (Westfield ×2, KKIA at SAR 30.8M, Villa Hegra, AlUla Rome) lift the base to 34 while 26_343 Etihad (DCAA, SAR 7.7M wtd, chased since March) is cancelled by the client, but the loss rate stays above 30% after W34 (Sikka, Dubai Youth, Al Fahidi — all without documented reasons). Aging pipeline plus undocumented losses is the pattern of the cycle.</p>
       </div>
     </div>
   </div>
@@ -1153,7 +1153,7 @@ tr.fu-red .fu-chip{background:var(--urgent)} tr.fu-amber .fu-chip{background:var
 
   <div class="foot">
     <div>Aimes · BD Weekly · Internal · Cycle 2026</div>
-    <div>43 reports archived · W01 → W44 · 2026</div>
+    <div>44 reports archived · W01 → W45 · 2026</div>
   </div>
 </div>
 
@@ -1162,8 +1162,94 @@ tr.fu-red .fu-chip{background:var(--urgent)} tr.fu-amber .fu-chip{background:var
 </div>
 <script>
 const REPORTS = [
+  // W45 — 22 - 26 Nov 2026 (PDF n°45 dated 26 Nov, received 30 Nov)
+  { num:45, week:'22 – 26 Nov 2026', latest:true,
+    headline:'26_398 CBK final review 30 Nov → joint proposal to contractors 1 Dec, tender 8 Dec · 26_397 JHD (Athr lead) 3 Dec · NEW 26_405 Asaan Arts Courtyard 9 Dec · 26_402 Asaan 2027 10 Dec · 26_403T Tuwaiq 13 Dec · 26_404 DCAA Tender 81 — GO, Aimes leading, 24 Dec · 26_391 Diriyah PTC + revised TP submitted 28 Nov (receipt confirmed) · DECLINED: 26_401 MODA advisory and the Westfield Riyadh expanded scope (out of scope) · 26_388 Villa Hegra award and 26_234 Misk review pending',
+    metrics:{ subWeek:0, subYTD:38, won:2, lost:13, noUpd:16, canc:7, wonRate:'5.3%', lostRate:'34.2%', cancRate:'18.4%', noUpdRate:'42.1%', delta:'+0' },
+    timeline:{ cols:['29 Nov – 5 Dec','6 – 12 Dec','13 – 24 Dec'], rows:[
+      ['26_398 · CBK','Central Bank of Kuwait Museum — joint proposal w/ Barker Langham',[{c:0,t:'REVIEW 30/11 · SUBMIT 01/12',k:'deadline'},{c:1,t:'TENDER 08/12 (MAY EXTEND)',k:'deadline'}]],
+      ['26_397 · JHD','Ramadan Season in Al Balad — Jeddah Historic District (Athr lead)',[{c:0,t:'DUE 03/12',k:'deadline'}]],
+      ['26_405 · Asaan','Asaan Arts Courtyard — new RFP',[{c:0,t:'RFP REVIEW',k:'ontrack'},{c:1,t:'DUE 09/12',k:'deadline'}]],
+      ['26_402 · Asaan','Asaan 2027 — Community Engagement Public Program (Misk)',[{c:0,t:'VENUE OPTIONS 02/12',k:'ontrack'},{c:1,t:'DUE 10/12',k:'deadline'}]],
+      ['26_403T · RCRC','Tuwaiq Sculpture 2027 — Operational Management Services (via Athr)',[{c:0,t:'TP IN DEVELOPMENT',k:'ontrack'},{c:1,t:'INTERNAL DEADLINE 06/12',k:'ontrack'},{c:2,t:'DUE 13/12 13:00 · HAND-DELIVERED',k:'deadline'}]],
+      ['26_404 · DCAA','MODA — Museum Planning, Content, Collections & Visual Identity (Tender 81) — Aimes lead',[{c:0,t:'KICK-OFF · BID BOND VALUE',k:'ontrack'},{c:2,t:'DUE 24/12',k:'deadline'}]],
+      ['26_403 · CRÉO','Plancton Odyssée — Travelling Exhibition, Oman',[{c:0,t:'FINANCIAL PROPOSAL · DATE TBC',k:'ontrack'}]],
+      ['26_388 · Villa Hegra','Villa Hegra Programming — award decision',[{c:0,t:'AWARD TARGET END NOV / EARLY DEC',k:'ontrack'}]]
+    ]},
+    cards:[
+      {id:'26_398',title:'Rehabilitation of the Ancillary Building & Establishment of the Central Bank of Kuwait Museum',client:'Central Bank of Kuwait · w/ Barker Langham · main contractors',status:'urgent',deadline:'Final review Mon 30 Nov · submission 1 Dec · tender 8 Dec (may be extended)',countdown:'upcoming',cd:'urgent',detail:'Technical proposal shared with Barker Langham, who are developing their section; final review meeting on Monday 30 November ahead of the agreed submission to the main contractors on 1 December (PDF n°45). SAK shared the technical evaluation criteria (items 2.6–5.6) and asks to flag any non-compliance (SAK email, 24 Nov). Tender closing 8 Dec, possibly extended once the meeting minutes are issued; proposal in English (D&F Interiors, 23 Nov).'},
+      {id:'26_397',title:'Ramadan Season in Al Balad — Jeddah Historic District',client:'Jeddah Historic District Program · w/ Athr (lead)',status:'ontrack',deadline:'Submission 3 Dec 2026',countdown:'upcoming',cd:'',detail:'Athr is leading the bid; the technical proposal is under development. Submission deadline 3 December (PDF n°45).'},
+      {id:'26_405',title:'Asaan Arts Courtyard',client:'Misk Foundation (Asaan)',status:'ontrack',deadline:'Submission 9 Dec 2026',countdown:'upcoming',cd:'',detail:'New (PDF n°45): a new RFP has been received and the documents are under review. Submission deadline 9 December — one day before the Asaan 2027 programme proposal.'},
+      {id:'26_402',title:'Asaan 2027 — Community Engagement Public Program',client:'Misk Foundation (Asaan)',status:'ontrack',deadline:'Venue options 2 Dec · submission 10 Dec',countdown:'upcoming',cd:'',detail:'Meeting with Aya and Piero held to define the programme structure and visitor experience; technical proposal under development; submission deadline 10 December (PDF n°45). Asaan briefing of 25 Nov: brand-awareness teaser, families and youth first, small sensory story-led experiences, Diriyah preferred, after April 2027, budget range 1–5 million (currency not stated); Aimes to update the venue options by 2 Dec (meeting minutes, Manal, 26 Nov).'},
+      {id:'26_403T',title:'Tuwaiq Sculpture 2027 — Operational Management Services',client:'RCRC · via Athr',status:'ontrack',deadline:'Internal deadline 6 Dec · hand-delivery Sun 13 Dec, 13:00 KSA',countdown:'upcoming',cd:'',detail:'Technical proposal under development; submission deadline 13 December (PDF n°45). Limited tender addressed to Athr; scope split agreed in principle at the 25 Nov pre-kickoff, with JV vs subcontract, Hwadi role and the relocation clause still open; internal deadline Sun 6 Dec (UAE office closed 2–3 Dec); hard copy at RCRC HQ, Diplomatic Quarter (recap, Assia, 25 Nov). Code 26_403 is still shared with Plancton Odyssée in the PDF.'},
+      {id:'26_404',title:'Museum Planning, Content, Collections & Visual Identity Consultancy — MODA (Tender 81 · RFQ 821853)',client:'Dubai Culture & Arts Authority',status:'ontrack',deadline:'Submission 24 Dec 2026, 23:59 Dubai',countdown:'upcoming',cd:'',detail:'Participation confirmed, with Aimes leading the bid; kick-off this week. The estimated proposal value must be confirmed and shared with the team to arrange the bid bond. Submission deadline 24 December (PDF n°45). Clarification questions and an extension request were sent on 24 Nov; DCAA answered the eligibility question on 26 Nov (GRP notification).'},
+      {id:'26_403',title:'Plancton Odyssée — Travelling Exhibition, Oman',client:'National museum, Manah (near Nizwa), Oman · w/ CRÉO',status:'ontrack',deadline:'TBC',countdown:'upcoming',cd:'',detail:'Collaboration with CRÉO: financial proposal under development (PDF n°45). No deadline given.'},
+      {id:'26_392',title:'King Fahd Glorious Qur\'an Printing Complex — Technical Proposal',client:'KFGQPC · w/ Athr',status:'ontrack',deadline:'TBC',countdown:'upcoming',cd:'',detail:'Not in PDFs n°40–45 — kept active (Assia, 24 Nov).'},
+      {id:'26_391',title:'Diriyah Public Art Consultancy Services Framework',client:'Diriyah Company · JV w/ Athr',status:'ontrack',deadline:'PTC + revised TP submitted 28 Nov · evaluation',countdown:'awaiting',cd:'',ext:'PTC 01 21 → 28 Nov',detail:'PTC clarifications and the revised technical proposal were submitted on Saturday 28 November; the client has confirmed receipt (PDF n°45). Revision of the 2 Nov bid — not counted again.'},
+      {id:'26_388',title:'Villa Hegra Programming',client:'Villa Hegra',status:'ontrack',deadline:'Review meeting held 23 Nov · award targeted end Nov / early Dec',countdown:'awaiting',cd:'',detail:'Client review meeting held 23 November; contract award targeted for the end of November or early December (Read AI meeting recap, 23 Nov). Not mentioned in PDF n°45. Submitted 1 Oct.'},
+      {id:'26_234',title:'Public Art Commission Program (MAR-NEG-1082)',client:'Misk Foundation',status:'ontrack',deadline:'Revised TP+FP submitted 21 Nov · client review',countdown:'awaiting',cd:'',ext:'Negotiation extended → 31 Oct · revised 21 Nov',detail:'Revised technical and financial proposals submitted on 21 November: SAR 3,361,747.18 excl. VAT (PDF n°44). Not mentioned in PDF n°45.'},
+      {id:'26_395',title:'Framework Agreement — Artwork Loans & Acquisitions + Operational & Logistics Services (Museum of World Cultures)',client:'MOC · w/ Athr',status:'ontrack',deadline:'Submitted 8 Nov 2026',countdown:'awaiting',cd:'',detail:'Submitted on Ariba 8 Nov with Athr. Partner-led follow-up (day 30 on 8 Dec).'},
+      {id:'26_400',title:'Aramco Stadium — VIP Art Curation & Production',client:'Aramco Stadium · w/ Cultural Impact',status:'ontrack',deadline:'Submitted (W41)',countdown:'awaiting',cd:'',detail:'Curatorial proposal submitted with Cultural Impact. Value TBC. Aramco vendor profile: GOSI certificate expired — renewal required.'}
+    ],
+    pipeline:[
+      {head:'Pipeline Opportunities',count:12,items:[
+        ['RCU — Wadi AlFann Presents: Agnes Denes — Main Contractor (EOI)','Expression of interest shared with RCU · waiting for the RFP (PDF n°45)','awaiting','EOI sent'],
+        ['AlUla Perfumers Residency (ISIPCA)','Declined: limited scope and value (PDF n°44)','lost','DECLINED'],
+        ['Almosa — Holiday Inn Rose Yard, Riyadh — Artwork & Decorative Accessories RFQ','Itemised quotation requested for manufacture, supply and installation of framed canvas artworks, a macramé wall piece for the restaurant and official leadership portraits, plus decorative accessories (planters already completed, excluded) · quotation deadline TBC · go/no-go not stated (PDF n°43; Almosa, 11 Nov)','awaiting','RFQ received'],
+        ['RCU — AlUla Community Initiatives','RCU asked for a discussion with Piero on financial, in-kind or specialist support for local community programmes (RCU, 5 Nov · PDF n°42)','awaiting','Discussion'],
+        ['Bahrain Pavilion','Waiting for the RFP (PDF n°45)','awaiting','Awaiting RFP'],
+        ['Sela — Wonder Garden 2026 (BLVD City) & Ethnosport 2026 (Riyadh Season)','RFQs and final reminders received (PDF n°42) · Wonder Garden Facades: updated BOQ, revised offer due 8 Nov 17:00 · new Wonder Garden Furniture RFQ (Sela 10 Nov, reminder 11 Nov) · Ethnosport: updated BOQ and BAFO requested by 9 Nov 20:00 (Sela 9 Nov, sent to all service providers — Aimes participation to confirm) · go/no-go not stated (earlier Wonder Garden round declined 21–22 Oct)','awaiting','RFQs received'],
+        ['Red Sea Global — R07-HC1D26 / R08-HE1D26 Shura Central & East Hotel 1 — Artworks Consultancy','Ariba events closed 3 Nov · consultancy agreements filed in the 26_353 team site · RSG asks Aimes to stamp and return the missing contract annexures for R07-HC1D26 (RSG Ariba, 16–17 Nov) — RSG cannot open the file link and asks for Annexes 1 & 2 split into 3 ZIP files sent as 3 Ariba messages (RSG Ariba, 19 Nov) · AMAALA asks for the stamped Schedule 03 – Services on the 26_353 event Doc254480752 ASAP (19 Nov) · link with the awarded package to confirm','awaiting','Action ASAP'],
+        ['Expo 2030 Riyadh — Swiss Pavilion','Interest expressed to the Embassy of Switzerland (13 Oct) — no reply yet','awaiting','Interest sent'],
+        ['MANE Saudi Arabia x Aimes','Introductory meeting held — follow-up to define','awaiting','Meeting held'],
+        ['Dubai Police — public tender list','Tenders closing 19 Oct – 31 Dec 2026 (procurement@, 16 Oct) — to review for culture/events lots','awaiting','To review'],
+        ['Sela — Falcon Festival 2026 (King Abdulaziz Falcon Festival)','Five requests: Production 1, PKG 4 Production 2 & 3, PKG 5 Branding, PKG 7 Race Area Preparation — out of scope (PDF n°42)','lost','OUT OF SCOPE'],
+        ['Sela — Qatif Season 2026 · Al Hajj Exhibition 2026','Declined: capacity, timeline and scope (Benedetta 21–22 Oct · PDF n°40)','lost','DECLINED']
+      ]},
+      {head:'To chase — submitted, no client decision (follow-up policy, 22 Nov)',count:12,items:[
+        ['26_356 Westfield by Cenomi — Jeddah & Riyadh','Submitted 23 Apr · no client decision in tenders@','awaiting','TO CHASE'],
+        ['26_387 Westfield Riyadh Art Strategy (Cenomi, w/ Cultural Impact)','Submitted 17 Sep (RFP 81267) · expanded scope under RFP 83239 declined as out of scope (PDF n°45) · status of the original bid to confirm','awaiting','TO CONFIRM'],
+        ['Cultural Activations in the City of Paris (MOC)','Resubmitted 4 Jun 2026 (re-tender Doc248787297) at the same value as the first bid, SAR 54.6M excl. VAT — confirmed by Manal (26 Nov) · no client update since','awaiting','TO CHASE'],
+        ['26_368 District 11 — Urban Core Office Architect (Qiddiya, w/ BIG)','Submitted 9 Jun via BIG · no outcome','awaiting','TO CHASE'],
+        ['26_369 Int\'l Film Criticism Conference 2026 (MOC, Hwadi-led)','Submitted 14 Jun · no outcome','awaiting','TO CHASE'],
+        ['26_376 Money 20/20 — Emkan Booth Production','Submitted 2 Jul · last client reply 12 Jul: "RFP under review, evaluation ongoing"','awaiting','TO CHASE'],
+        ['26_375 Madinah Rock Display (PMBS Museum)','TP+FP 14 Jul, revised commercial offer after discount (PDF n°29) · no outcome','awaiting','TO CHASE'],
+        ['26_381 Venice Architecture Biennale 2027 (MOC, w/ Flint Culture)','Submitted 6 Aug · Flint asked on 6 Nov whether the bid was lost — no client outcome','awaiting','TO CHASE'],
+        ['26_385 Almadina Azarqa Masterplan, Oman (w/ BIG)','Materials sent to BIG 19 Aug · no outcome','awaiting','TO CHASE'],
+        ['26_383 Saudi National Museum Activation & Operations (MOC)','Submitted 23 Aug (SAR 4.28M) · no outcome','awaiting','TO CHASE'],
+        ['26_389 Westfield Jeddah Opening Events (Cenomi)','Submitted 15 Sep (Teradix RFQ 81484) · no outcome','awaiting','TO CHASE'],
+        ['26_390 KKIA Art Framework Agreement (RAC)','Submitted 27 Sep · status chased with Riyadh Airports procurement on 9 Nov — no reply yet','awaiting','CHASED 9 NOV']
+      ]},
+      {head:'Submitted RFPs / General Updates',count:17,items:[
+        ['26_387 Westfield Riyadh — expanded scope (Cenomi RFP 83239, w/ Cultural Impact)','Declined — out of scope (PDF n°45) · no updated proposal submitted','lost','DECLINED'],
+        ['26_401 Museum of Digital Art (MODA) Dubai — Strategic & Museum Advisory (RFQ 817172, via AEA Consulting)','Participation declined (PDF n°45) · Aimes pursues the second DCAA tender 26_404 as lead instead','lost','DECLINED'],
+        ['26_396 NPUAE 2027 — Exhibition Construction (UAE Pavilion, La Biennale di Venezia)','LOST (NPUAE 17 Nov · PDF n°44) · debrief (to apply in next proposals): methodology OK; price ~3× the Slovenian bidder; lack of experience beyond the KSA pavilions','lost','LOST'],
+        ['26_380 Passages of Light AlUla (Italian Embassy · RCU)','Postponed at the Embassy\'s request (1 Nov) to after Ramadan · RCU proposes the Design Space, public dates 4 Apr – 15 May 2027 (installation week of 28 Mar, dismantling week of 16 May) and asks whether the Embassy and Aimes can run daily operations and security (RCU emails, 19 & 23 Nov) — reply pending','awaiting','NEW DATES PROPOSED'],
+        ['26_399 DGDA — RFI Museum Development Public Artworks (Pre-Concept)','RFI submitted 25 Oct · Ariba "Pending Selection" · RFI, not counted','awaiting','RFI submitted'],
+        ['26_393 RCRC PQQ — RACS','Revised PQQ submitted 19 Oct w/ Richmond Engineering — awaiting pre-qualification outcome (PQQ, not counted)','awaiting','PQQ submitted'],
+        ['26_394 Expo 2030 PQQ — Exhibition Design (JV w/ Athr)','PQQ submitted 13 Oct (Response 55296) — awaiting pre-qualification outcome (PQQ, not counted)','awaiting','PQQ submitted'],
+        ['26_381 Venice Architecture Biennale 2027 (MOC, w/ Flint Culture)','Submitted 6 Aug · Flint Culture asks whether the bid was lost — no client outcome in tenders@ (Flint, 6 Nov)','awaiting','No outcome'],
+        ['26_366 Permanent Arabic Language Exhibitions (KSAAL, w/ Hwadi)','Awarded to Enzo Arabia at SAR 5,342,072 vs Aimes SAR 8,685,128.80 (−38.5%)','lost','LOST'],
+        ['26_384 AlUla, Wonder of Arabia — Rome Exhibition (Afalula)','Not selected (22 Oct) · feedback requested by Benedetta','lost','LOST'],
+        ['Kidana — Al Mashaer public art (w/ One Works)','Bid closed after Parsons\' withdrawal and scope changes (cancelled)','lost','CANCELLED'],
+        ['Heritage Commission — Salon du Patrimoine, Paris','Heritage Commission cancelled its participation (22 Oct)','lost','CANCELLED'],
+        ['Afalula — Contemporary Art Exhibition AlUla (Horse Exhibition)','Submitted 19 Jun · Afalula: exhibition postponed indefinitely due to changing circumstances in the region (client email, 12 Nov) · marked cancelled (Assia, 16 Nov) — cancelled ≠ lost, stays in the base as no update','lost','CANCELLED'],
+        ['26_363 Dubai Art Residency','Cancelled by DCAA (12 Oct) — bank guarantee release and fee refund follow-up','lost','CANCELLED'],
+        ['Aramco vendor profile','GOSI certificate expired 6 Nov (Aramco failure notice, 6 Nov) · Nationalization certificate and CR annual confirmation also failed (1 Nov) — renewal required','active','Admin · overdue'],
+        ['26_353 Red Sea Artwork Package','Awarded — in delivery · Ariba contract event Doc254480752 closed 10 Nov, Pending Selection','won','Awarded'],
+        ['26_374 Public Art Abu Dhabi','Awarded — in delivery','won','Awarded']
+      ]}
+    ],
+    notes:[
+      ['Metrics transparency','PDF n°45 (week 22–26 Nov) reports 0 submitted this week · 38 cumulative · 2 won (5.26%) · 13 lost (34.21%) · 23 no update (60.52%). Dashboard shows 38 · 2 won · 13 lost · 7 cancelled · 16 awaiting — the PDF\'s 23 "no update" include the 7 client cancellations, shown separately here. No change vs n°44. The Diriyah revised technical proposal of 28 Nov is a revision of the 2 Nov bid and is not counted (PDF agrees: 0 this week).'],
+      ['Declined this week','26_401 MODA advisory (RFQ 817172, via AEA Consulting): participation declined — never submitted, so no KPI effect; Aimes leads the second DCAA tender 26_404 instead. Westfield Riyadh (26_387): the expanded scope under Cenomi RFP 83239 is declined as out of scope. The original 17 Sep bid (SAR 11.49M, RFP 81267) is still counted as awaiting — its status is to confirm, since RFP 83239 was said to replace 81267.'],
+      ['ID notes','26_403 is still used in the PDF for both Plancton Odyssée (CRÉO) and Tuwaiq Sculpture 2027 (dashboard id 26_403T) · 26_404 = DCAA Tender 81 / RFQ 821853 · new 26_405 = Asaan Arts Courtyard · Misk Public Art Commission = 26_364 in the PDF (dashboard 26_234) · Westfield Riyadh = 26_387.'],
+      ['Active Projects — curated for the 30 Nov all-hands','Order: open deadlines by date (CBK 30 Nov / 1 Dec / 8 Dec; JHD 3 Dec; Asaan Arts Courtyard 9 Dec; Asaan 2027 10 Dec; Tuwaiq 13 Dec; DCAA Tender 81 24 Dec), then no date (Plancton Odyssée, KFGQPC), then client decision pending (Diriyah revised TP, Villa Hegra award, Misk revised offer), then submitted and awaiting (MOWC, Aramco Stadium). Moved OUT: MODA advisory (declined) and the Westfield Riyadh resubmission (declined) → General Updates. Moved IN: 26_405 Asaan Arts Courtyard. Awarded projects stay out of Active Projects.'],
+      ['Finance tab','Updated to 30 Nov: 26_404 and 26_405 added to bids in preparation; Westfield Riyadh flagged (expanded scope declined, original bid status to confirm). NetSuite reconciliation of 26 Nov unchanged.']
+    ]
+  },
   // W44 — 15 - 19 Nov 2026 (PDF n°44 dated 19 Nov, received 22 Nov)
-  { num:44, week:'15 – 19 Nov 2026', latest:true,
+  { num:44, week:'15 – 19 Nov 2026',
     headline:'26_391 Diriyah revised TP Sat 28 Nov · 26_398 CBK joint proposal w/ Barker Langham to contractors 1 Dec, tender 8 Dec (may be extended) · 26_397 JHD (Athr) 3 Dec · 26_401 MODA 7 Dec · 26_402 Asaan proposal 9–10 Dec (venue options 2 Dec) · 26_403T Tuwaiq kick-off 27 Nov → hand-delivery 13 Dec · NEW IN: 26_404 DCAA RFQ 821853 (MODA museum planning, content, collections & identity) 24 Dec · 26_387 Westfield Riyadh resubmission, date TBC · 26_388 Villa Hegra award targeted end Nov / early Dec · 26_234 Misk revised offer under client review · NPUAE 26_396 lost (debrief logged)',
     metrics:{ subWeek:0, subYTD:38, won:2, lost:13, noUpd:16, canc:7, wonRate:'5.3%', lostRate:'34.2%', cancRate:'18.4%', noUpdRate:'42.1%', delta:'+0' },
     timeline:{ cols:['29 Nov – 5 Dec','6 – 12 Dec','13 – 19 Dec'], rows:[
@@ -2961,7 +3047,8 @@ const KPI_HISTORY = [
   { w:41, sub:35, won:2, lost:12, noUpd:15, canc:6 },
   { w:42, sub:38, won:2, lost:12, noUpd:18, canc:6 },
   { w:43, sub:38, won:2, lost:12, noUpd:17, canc:7 },
-  { w:44, sub:38, won:2, lost:13, noUpd:16, canc:7 }
+  { w:44, sub:38, won:2, lost:13, noUpd:16, canc:7 },
+  { w:45, sub:38, won:2, lost:13, noUpd:16, canc:7 }
 ];
 
 const SUBMISSIONS_PER_WEEK = [
@@ -2969,7 +3056,7 @@ const SUBMISSIONS_PER_WEEK = [
   { w:6, sub:1 }, { w:7, sub:1 }, { w:8, sub:0 },
   { w:9, sub:1 }, { w:10, sub:0 }, { w:11, sub:2 }, { w:12, sub:1 },
   { w:13, sub:0 }, { w:14, sub:0 }, { w:15, sub:2 }, { w:16, sub:0 },
-  { w:17, sub:0 }, { w:18, sub:2 }, { w:19, sub:2 }, { w:20, sub:1 }, { w:21, sub:3 }, { w:22, sub:4 }, { w:23, sub:1 }, { w:24, sub:2 }, { w:25, sub:0 }, { w:26, sub:2 }, { w:27, sub:0 }, { w:28, sub:1 }, { w:29, sub:1 }, { w:30, sub:0 }, { w:31, sub:1 }, { w:32, sub:1 }, { w:33, sub:0 }, { w:34, sub:0 }, { w:35, sub:2 }, { w:36, sub:1 }, { w:37, sub:2 }, { w:38, sub:0 }, { w:39, sub:0 }, { w:40, sub:0 }, { w:41, sub:1 }, { w:42, sub:3 }, { w:43, sub:0 }, { w:44, sub:0 }
+  { w:17, sub:0 }, { w:18, sub:2 }, { w:19, sub:2 }, { w:20, sub:1 }, { w:21, sub:3 }, { w:22, sub:4 }, { w:23, sub:1 }, { w:24, sub:2 }, { w:25, sub:0 }, { w:26, sub:2 }, { w:27, sub:0 }, { w:28, sub:1 }, { w:29, sub:1 }, { w:30, sub:0 }, { w:31, sub:1 }, { w:32, sub:1 }, { w:33, sub:0 }, { w:34, sub:0 }, { w:35, sub:2 }, { w:36, sub:1 }, { w:37, sub:2 }, { w:38, sub:0 }, { w:39, sub:0 }, { w:40, sub:0 }, { w:41, sub:1 }, { w:42, sub:3 }, { w:43, sub:0 }, { w:44, sub:0 }, { w:45, sub:0 }
 ];
 
 // Project journey across 20 reporting weeks (W01..W21, W02 missing from records)
@@ -2979,202 +3066,208 @@ const SUBMISSIONS_PER_WEEK = [
 const PROJECTS = [
   // ── 2026 SUBMITTED PITCHES ─────────────────────
   { id:'26_353', name:'Red Sea Artwork Package', client:'Red Sea Global', extensions:4,  value:18528385, prob:100, valueSrc:'awarded — projected total = NetSuite weighted 13,896,289 ÷ 75% · to reconcile with NetSuite', subDate:'2026-03-30',
-    weeks:['','','','','','','','a','u','u','a','a','u','u','s','s','a','h','a','a','','','','h','','','','','','','','','','','','','','w','','','','',''],
+    weeks:['','','','','','','','a','u','u','a','a','u','u','s','s','a','h','a','a','','','','h','','','','','','','','','','','','','','w','','','','','',''],
     events:[{w:10,t:'s',d:'Submitted ~30 Mar'},{w:14,t:'s',d:'Final submitted 29 Apr'},{w:15,t:'s',d:'Final v2 submitted 7 May'},{w:17,t:'h',d:'Entered negotiation — preferred bidder, BOQ ongoing'},{w:37,t:'w',d:'AWARDED — final Shura Agreement issued for signature (n°39)'}] },
   { id:'26_354', name:'Dubai Fest. Youth Performing Arts', client:'DCAA', value:1719441, prob:25, subDate:'2026-03-26',
-    weeks:['','','','','a','a','a','a','a','s','','','a','a','a','u','s','','','','','','','','','','','','','','','','l','','','','','','','','','',''],
+    weeks:['','','','','a','a','a','a','a','s','','','a','a','a','u','s','','','','','','','','','','','','','','','','l','','','','','','','','','','',''],
     events:[{w:9,t:'s',d:'Submitted 26 Mar'},{w:15,t:'s',d:'Resubmitted (post-republish)'},{w:32,t:'l',d:'Not Awarded — reported n°34 (10 Sep)'}] },
   { id:'26_355', name:'Museums & Heritage 3-yr Retainer', client:'DCAA', extensions:1,  value:228050, prob:25, subDate:'2026-03-26',
-    weeks:['','','','','','','a','u','a','s','','','','','','','','','','','','','','l','','','','','','','','','','','','','','','','','','',''],
+    weeks:['','','','','','','a','u','a','s','','','','','','','','','','','','','','l','','','','','','','','','','','','','','','','','','','',''],
     events:[{w:9,t:'s',d:'Submitted 26 Mar'},{w:23,t:'l',d:'Not Awarded — bid bond release initiated'}] },
   { id:'26_343', name:'Etihad Museum Public Space', client:'DCAA', extensions:3,  value:7701984, prob:25, subDate:'2026-03-02',
-    weeks:['a','a','a','a','a','a','a','s','a','a','a','a','a','a','','','','','','','','','','','','','','','','','','','','','','c','','','','','','',''],
+    weeks:['a','a','a','a','a','a','a','s','a','a','a','a','a','a','','','','','','','','','','','','','','','','','','','','','','c','','','','','','','',''],
     events:[{w:7,t:'s',d:'Submitted 02 Mar 2026'}] },
   { id:'26_350', name:'MAC — Museum of Contemporary Art Panamá', client:'ADS74 collab',
-    weeks:['','','','a','a','a','a','a','a','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','',''] },
+    weeks:['','','','a','a','a','a','a','a','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','',''] },
   { id:'26_351', name:'HYKAL — Aimes Collaboration', client:'Al-Jouf & Qassim Museums',
-    weeks:['','','','a','a','','','','a','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','',''] },
+    weeks:['','','','a','a','','','','a','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','',''] },
   { id:'26_356', name:'Westfield by Cenomi — Jeddah & Riyadh', client:'Cenomi Centers', value:4462061, prob:25, valueSrc:'Teradix #76827 · SAR 20,525,478.84 entered on Teradix (ended 27 Apr; = NetSuite OPP-0250), incl. VAT like #81484 → ≈ SAR 17,848,242 excl. × 25% · superseded by 26_389 + WestfieldRA (re-tendered) — excluded from the weighted pipeline', subDate:'2026-04-23', superseded:'26_389 Westfield Jeddah (15 Sep) + WestfieldRA Westfield Riyadh (17 Sep)',
-    weeks:['','','','','','','','','a','a','a','a','a','s','','','','','','','','','','','','','','','','','','','','','','','','','','','','',''],
+    weeks:['','','','','','','','','a','a','a','a','a','s','','','','','','','','','','','','','','','','','','','','','','','','','','','','','',''],
     events:[{w:13,t:'s',d:'Submitted 23 Apr'}] },
   { id:'26_357', name:'Sikka 2027 — Event Planning', client:'DCAA', extensions:2,  value:10794819, prob:25, subDate:'2026-05-11',
-    weeks:['','','','','','','','','','a','a','a','a','a','a','u','s','','','','','','','u','s','a','','','','','','','l','','','','','','','','','',''],
+    weeks:['','','','','','','','','','a','a','a','a','a','a','u','s','','','','','','','u','s','a','','','','','','','l','','','','','','','','','','',''],
     events:[{w:16,t:'s',d:'Submitted 11 May'},{w:24,t:'s',d:'Revised BOQ submitted 13 Jul · client meeting to review BOQ & commercial'},{w:32,t:'l',d:'Not Awarded — reported n°34 (10 Sep)'}] },
   { id:'26_358', name:'Aldar Curatorial & Collections', client:'Aldar Development', value:335073, prob:25, subDate:'2026-04-17',
-    weeks:['','','','','','','','','','','','u','u','s','a','','','','','','','','','','l','','','','','','','','','','','','','','','','','',''],
+    weeks:['','','','','','','','','','','','u','u','s','a','','','','','','','','','','l','','','','','','','','','','','','','','','','','','',''],
     events:[{w:13,t:'s',d:'Technical submitted 17 Apr'},{w:14,t:'s',d:'Commercial submitted'},{w:24,t:'l',d:'Not Awarded'}] },
   { id:'26_361', name:'Public Art Strategy', client:'Aldar Development', value:115896, prob:25, subDate:'2026-05-10',
-    weeks:['','','','','','','','','','','','','','','u','u','s','','','','','','','','l','','','','','','','','','','','','','','','','','',''],
+    weeks:['','','','','','','','','','','','','','','u','u','s','','','','','','','','l','','','','','','','','','','','','','','','','','','',''],
     events:[{w:16,t:'s',d:'Submitted 10 May'},{w:24,t:'l',d:'Not Awarded'}] },
   { id:'26_362', name:'Curatorial Dev. & Exhibition Design', client:'DCAA', extensions:1,
-    weeks:['','','','','','','','','','','','','','','','','a','u','c','','','','','','','','','','','','','','','','','','','','','','','',''] },
+    weeks:['','','','','','','','','','','','','','','','','a','u','c','','','','','','','','','','','','','','','','','','','','','','','','',''] },
   { id:'26_363', name:'Dubai Art Residency', client:'DCAA', value:3179872, prob:25, subDate:'2026-05-21',
-    weeks:['','','','','','','','','','','','','','','','','','s','a','','','','s','','','','a','','','','','','','','','','','c','','','','',''],
+    weeks:['','','','','','','','','','','','','','','','','','s','a','','','','s','','','','a','','','','','','','','','','','c','','','','','',''],
     events:[{w:17,t:'s',d:'Submitted 21 May'},{w:22,t:'s',d:'BAFO revised commercial submitted 2 Jul'}] },
   { id:'26_365', name:'Red Palace Art Package', client:'Diriyah Biennale Foundation', value:483915,
-    weeks:['','','','','','','','','','','','','','','','','','s','l','','','','','','','','','','','','','','','','','','','','','','','',''],
+    weeks:['','','','','','','','','','','','','','','','','','s','l','','','','','','','','','','','','','','','','','','','','','','','','',''],
     events:[{w:17,t:'s',d:'Submitted 18 May'},{w:18,t:'l',d:'Not awarded'}] },
   { id:'26_349', name:'Villa Hegra x Asia Now', client:'Afalula',
-    weeks:['','','','a','s','a','a','a','a','s','a','a','a','a','l','','','','','','','','','','','','','','','','','','','','','','','','','','','',''],
+    weeks:['','','','a','s','a','a','a','a','s','a','a','a','a','l','','','','','','','','','','','','','','','','','','','','','','','','','','','','',''],
     events:[{w:4,t:'s',d:'Submitted TP+FP 11 Feb'},{w:9,t:'s',d:'Refloated — resubmitted 23 Mar'},{w:14,t:'l',d:'Not awarded'}] },
   { id:'26_352', name:'Traditional Arts Festival', client:'MOC', extensions:1,
-    weeks:['','','','','a','s','a','a','a','l','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','',''],
+    weeks:['','','','','a','s','a','a','a','l','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','',''],
     events:[{w:5,t:'s',d:'Submitted 15 Feb'},{w:9,t:'l',d:'LOST'}] },
   { id:'Paris', name:'Cultural Activations in the City of Paris', client:'MOC', value:13646493, prob:25, valueSrc:'resubmitted 4 Jun 2026 at the same value as the first bid (Manal, confirmed to Assia 26 Nov) · SAR 54,585,970 excl. VAT (Ariba Doc227413832, Nov 2025; re-tender Doc248787297) × 25% · to reconcile with NetSuite', subDate:'2026-06-04',
-    weeks:['','','','','','','','','','','','','','','','','','','s','a','','','','','','','','','','','','','','','','','','','','','','',''],
+    weeks:['','','','','','','','','','','','','','','','','','','s','a','','','','','','','','','','','','','','','','','','','','','','','',''],
     events:[{w:18,t:'s',d:'Resubmitted 4 Jun'}] },
   { id:'26_370', name:'Vision 2030 Exhibition & Accompanying Programs', client:'MOC', partner:'Hwadi', prob:10, subDate:'2026-06-24',
-    weeks:['','','','','','','','','','','','','','','','','','','','a','u','s','','','s','a','','','','c','','','','','','','','','','','','',''],
+    weeks:['','','','','','','','','','','','','','','','','','','','a','u','s','','','s','a','','','','c','','','','','','','','','','','','','',''],
     events:[{w:21,t:'s',d:'Submitted 24 Jun'},{w:24,t:'s',d:'Revised commercial submitted — discount as requested by client'}] },
   { id:'26_372', name:'Awareness Trips in the Visual Arts Sector 2026', client:'MOC', prob:25, extensions:1, subDate:'2026-06-30',
-    weeks:['','','','','','','','','','','','','','','','','','','','','a','a','s','','','','c','','','','','','','','','','','','','','','',''],
+    weeks:['','','','','','','','','','','','','','','','','','','','','a','a','s','','','','c','','','','','','','','','','','','','','','','',''],
     events:[{w:22,t:'s',d:'Submitted 30 Jun'}] },
   { id:'26_374', name:'Public Art Abu Dhabi (Biennale)', client:'DCT Abu Dhabi', value:5600000, prob:100, valueSrc:'awarded — projected total = weighted 4,200,000 ÷ 75% · to reconcile with NetSuite',
-    weeks:['','','','','','','','','','','','','','','','','','','','','h','h','h','h','','','','','','','','','','','','','','w','','','','',''],
+    weeks:['','','','','','','','','','','','','','','','','','','','','h','h','h','h','','','','','','','','','','','','','','w','','','','','',''],
     events:[{w:20,t:'h',d:'Won — in negotiation (final terms)'},{w:21,t:'h',d:'Kapwani Kiwanga quote + draft schedule after site visit; contract finalization'},{w:22,t:'h',d:'Revised cost estimates for all 4 artists APPROVED by client'},{w:23,t:'h',d:'Nari Ward cost estimate reviewed & approved — approval complete for all 4 artists (Kiwanga AED 825,341 · Senatore AED 1,093,861 · Clottey AED 752,783 · Nari Ward AED 1,264,038, excl. VAT)'},{w:37,t:'w',d:'AWARDED — artist costs approved, contract phase (n°39)'}] },
   { id:'26_375', name:'Madinah Rock Display Project', client:'PMBS Museum for Arabic Calligraphy', value:488264, prob:25, valueSrc:'financial proposal 6 Aug (discounted) · SAR 1,953,057.82 excl. VAT (2,162,322.50 incl.) × 25% · replaces 14 Jul offer (Concept 1 SAR 3,337,685.69 / Concept 2 2,475,108.59) · note: the offer\'s BOQ lines add up to 1,817,525.88', subDate:'2026-07-14',
-    weeks:['','','','','','','','','','','','','','','','','','','','','','a','a','u','s','','a','a','','','','','','','','','','','','','','',''],
+    weeks:['','','','','','','','','','','','','','','','','','','','','','a','a','u','s','','a','a','','','','','','','','','','','','','','','',''],
     events:[{w:24,t:'s',d:'TP+FP submitted 14 Jul — 2 concept options: SAR 3.34M / 2.48M'}] },
   { id:'26_376', name:'Money 20/20 — Emkan Booth Production 2026', client:'Emkan', value:1285159, prob:25, valueSrc:'financial proposal 2 Jul · SAR 5,140,634.65 excl. VAT (5,911,729.85 incl. — PDF attached to the submission email) × 25% · pitch budget margin 55%', subDate:'2026-07-02',
-    weeks:['','','','','','','','','','','','','','','','','','','','','','','s','','','','','','','','','','','','','','','','','','','',''],
+    weeks:['','','','','','','','','','','','','','','','','','','','','','','s','','','','','','','','','','','','','','','','','','','','',''],
     events:[{w:22,t:'s',d:'Submitted 2 Jul (Ref#3307)'}] },
   { id:'26_378', name:'Leonardo da Vinci Exhibition Presentation', client:'Proactive Proposal', prob:10,
-    weeks:['','','','','','','','','','','','','','','','','','','','','','','a','a','st','st','st','st','','','','','','','','','','','','','','',''] },
+    weeks:['','','','','','','','','','','','','','','','','','','','','','','a','a','st','st','st','st','','','','','','','','','','','','','','','',''] },
   { id:'RCU_Rome', name:'Archaeological Exhibition in Rome (w/ Monod Mostre)', client:'RCU', prob:10,
-    weeks:['','','','','','','','','','','','','','','','','','','','','','','a','a','a','a','a','a','a','','','','','','','','','','','','','',''] },
+    weeks:['','','','','','','','','','','','','','','','','','','','','','','a','a','a','a','a','a','a','','','','','','','','','','','','','','',''] },
   { id:'HC_Venice', name:'Glass Residency Program — Venice (Sep)', client:'KSA / Int\'l', prob:10,
-    weeks:['','','','','','','','','','','','','','','','','','','','','','a','a','a','a','st','a','a','','c','','','','','','','','','','','','',''] },
+    weeks:['','','','','','','','','','','','','','','','','','','','','','a','a','a','a','st','a','a','','c','','','','','','','','','','','','','',''] },
   { id:'HC_Paris', name:'Salon du Patrimoine Culturel — Paris (Oct-Nov)', client:'KSA / Int\'l', prob:10,
-    weeks:['','','','','','','','','','','','','','','','','','','','','','a','a','a','a','a','a','a','','','','','','','','','','','','','','',''] },
+    weeks:['','','','','','','','','','','','','','','','','','','','','','a','a','a','a','a','a','a','','','','','','','','','','','','','','','',''] },
   { id:'HC_China', name:'Cultural Relations — China (Nov)', client:'KSA / Int\'l', prob:10,
-    weeks:['','','','','','','','','','','','','','','','','','','','','','a','a','a','a','a','c','','','','','','','','','','','','','','','',''] },
+    weeks:['','','','','','','','','','','','','','','','','','','','','','a','a','a','a','a','c','','','','','','','','','','','','','','','','',''] },
   { id:'AlUlaHorse', name:'Contemporary Art Exhibition AlUla (Horse Exhibition)', client:'Afalula', prob:10, subDate:'2026-06-19',
-    weeks:['','','','','','','','','','','','','','','','','','','','','s','','','','','','','','','','','','','','','','','','','','','c',''],
+    weeks:['','','','','','','','','','','','','','','','','','','','','s','','','','','','','','','','','','','','','','','','','','','c','',''],
     events:[{w:20,t:'s',d:'TP+FP submitted 19 Jun'}] },
   // ── NEW DEADLINES POST W20 ──────────────────────
   { id:'26_366', name:'Permanent Arabic Language Exhibitions', client:'KSAAL', partner:'Hwadi', value:868513, prob:10, valueSrc:'weekly report n°40 · Aimes bid SAR 8,685,128.80 × 10% · to reconcile with NetSuite', subDate:'2026-06-18',
-    weeks:['','','','','','','','','','','','','','','','','','a','u','u','s','','','','','','a','','','','','','','','','','','','l','','','',''],
+    weeks:['','','','','','','','','','','','','','','','','','a','u','u','s','','','','','','a','','','','','','','','','','','','l','','','','',''],
     events:[{w:20,t:'s',d:'Submitted 18 Jun'},{w:38,t:'l',d:'Lost — awarded to Enzo Arabia for Exhibitions & Conferences at SAR 5,342,072 vs Aimes SAR 8,685,128.80 (~38.5% lower) · report n°40'}] },
   { id:'26_367', name:'Int\'l Event Support / Culinary Arts', client:'MOC', partner:'Hwadi', extensions:1,  prob:25, subDate:'2026-06-10',
-    weeks:['','','','','','','','','','','','','','','','','','a','a','s','a','','','','','','c','','','','','','','','','','','','','','','',''],
+    weeks:['','','','','','','','','','','','','','','','','','a','a','s','a','','','','','','c','','','','','','','','','','','','','','','','',''],
     events:[{w:19,t:'s',d:'Submitted 10 Jun (w/ Hwadi)'}] },
   { id:'26_369', name:'Int\'l Film Criticism Conference 2026', client:'MOC', partner:'Hwadi (lead)', prob:10, valueSrc:'to confirm · price held by Hwadi (lead) — not in tenders@ or SharePoint', subDate:'2026-06-14',
-    weeks:['','','','','','','','','','','','','','','','','','','a','u','s','','','','','','','','','','','','','','','','','','','','','',''],
+    weeks:['','','','','','','','','','','','','','','','','','','a','u','s','','','','','','','','','','','','','','','','','','','','','','',''],
     events:[{w:20,t:'s',d:'Submitted 14 Jun (Hwadi-led)'}] },
   { id:'26_234', name:'Public Art Commission Program', client:'Misk Foundation', extensions:1, value:840437, prob:25, valueSrc:'revised TP+FP 21 Nov (PDF n°44) · SAR 3,361,747.18 excl. VAT (3,866,009.26 incl.) × 25% · previous: 31 Oct 2-artwork offer SAR 4,202,183.97 excl.; round 1 (10 Jun, 5 artists) SAR 9,560,049 excl. · PDF code 26_364', subDate:'2026-06-10',
-    weeks:['','','','','','','','','','','','','','','','','a','a','u','s','','','','','','','','','','','','','','','','','','u','u','s','','',''],
+    weeks:['','','','','','','','','','','','','','','','','a','a','u','s','','','','','','','','','','','','','','','','','','u','u','s','','','',''],
     events:[{w:19,t:'s',d:'Submitted 10 Jun'},{w:39,t:'s',d:'Revised T&F proposal (scope 5 → 2 artworks) submitted 31 Oct — Oracle Quote 173714 (MAR-NEG-1082) · counted as a W41 submission in PDF n°41'}] },
   { id:'26_368', name:'District 11 — Urban Core Office Architect', client:'Qiddiya', partner:'BIG', prob:10, valueSrc:'to confirm · price held by BIG — not in tenders@ or SharePoint', subDate:'2026-06-09',
-    weeks:['','','','','','','','','','','','','','','','','','','u','s','','','','','u','','','','','','','','','','','','','','','','','',''],
+    weeks:['','','','','','','','','','','','','','','','','','','u','s','','','','','u','','','','','','','','','','','','','','','','','','',''],
     events:[{w:19,t:'s',d:'Submitted to BIG 9 Jun'}] },
   // ── NEW OPPORTUNITIES — JUL 2026 ────────────────
   { id:'26_377', name:'Banan 4 — Saudi International Handicrafts Week', client:'MOC', prob:10,
-    weeks:['','','','','','','','','','','','','','','','','','','','','','','','a','s','','c','','','','','','','','','','','','','','','',''],
+    weeks:['','','','','','','','','','','','','','','','','','','','','','','','a','s','','c','','','','','','','','','','','','','','','','',''],
     events:[{w:24,t:'s',d:'TP+FP submitted — project value SAR 62.3M incl. VAT (PDF n°26 states 18 Jul; date TBC)'}] },
   { id:'26_379', name:'Design Preactivation Museum of the Incense Road AlUla', client:'Afalula', prob:10, subDate:'2026-07-26',
     events:[{w:26,t:'s',d:'Submitted 26 Jul — TP+FP · revised TP resubmitted after client review'},{w:27,t:'l',d:'Lost — reported in n°29 (6 Aug)'}],
-    weeks:['','','','','','','','','','','','','','','','','','','','','','','','a','a','u','s','l','','','','','','','','','','','','','','',''] },
+    weeks:['','','','','','','','','','','','','','','','','','','','','','','','a','a','u','s','l','','','','','','','','','','','','','','','',''] },
   { id:'26_380', name:'Passages of Light AlUla', client:'RCU & Italian Embassy', prob:10,
-    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','a','a','a','a','a','','','','','','a','a','','','','','',''],
+    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','a','a','a','a','a','','','','','','a','a','','','','','','',''],
     events:[] },
   { id:'26_381', name:'Venice Architecture Biennale 2027', client:'MOC', value:4178508, prob:25, valueSrc:'pricing model 6 Aug · SAR 16,714,030.53 excl. VAT (17,900,000 incl., mixed VAT) × 25% · Ignacio\'s BOQ pricing model dated submission day — portal figure to confirm', subDate:'2026-08-06',
-    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','a','u','s','','','','','','','','','','','','','','',''],
+    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','a','u','s','','','','','','','','','','','','','','','',''],
     events:[{w:27,t:'s',d:'Submitted 6 Aug — TP+FP'}] },
   { id:'26_382', name:'Villa Hegra Architecture Graduate Exchange Program', client:'Villa Hegra', extensions:1, prob:10,
-    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','u','c','','','','','','','','','','','','','','',''] },
+    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','u','c','','','','','','','','','','','','','','','',''] },
   { id:'26_383', name:'Saudi National Museum Activation & Operations', client:'MOC', extensions:1, value:1070554, prob:25, valueSrc:'financial proposal 23 Aug · SAR 4,282,215.10 excl. VAT (4,924,547.36 incl.) × 25% · pitch budget margin 26%', subDate:'2026-08-23',
-    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','a','u','s','','','','','','','','','','','','',''],
+    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','a','u','s','','','','','','','','','','','','','',''],
     events:[{w:29,t:'s',d:'Submitted 23 Aug — TP+FP · contract value SAR 4,282,215'}] },
   { id:'26_384', name:'AlUla, Wonder of Arabia — Rome Exhibition Concept', client:'Afalula', extensions:1, value:642189, prob:25, valueSrc:'weekly report n°37 · EUR 597,385 ≈ SAR 2,568,756 (EUR→SAR 4.30, rate TBC) × 25% · to reconcile with NetSuite', subDate:'2026-10-02',
-    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','a','a','a','a','a','a','u','u','s','','l','','','','',''],
+    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','a','a','a','a','a','a','u','u','s','','l','','','','','',''],
     events:[{w:35,t:'s',d:'Submitted 2 Oct — TP+FP · contract value ~EUR 597,385 (SAR value TBC)'},{w:37,t:'l',d:'Lost — not selected for the AWOA Rome exhibition design (Afalula email 22 Oct, confirmed by Assia)'}] },
   { id:'26_385', name:'BIG x Aimes — Almadina Azarqa Masterplan, Oman', client:'Grand Blue City Dev. SAOC', partner:'BIG', value:129161, prob:25, valueSrc:'financial proposal 19 Aug (to BIG) · OMR 60,999.97 incl. a 15% VAT line = OMR 53,043.45 excl. ≈ SAR 516,643 (1 OMR = 9.74 SAR) × 25% · Aimes fee share only · VAT rate to confirm (Oman VAT is 5%)', subDate:'2026-08-18',
-    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','a','u','s','s','','','','','','','','','','','',''],
+    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','a','u','s','s','','','','','','','','','','','','',''],
     events:[{w:30,t:'s',d:'Submission entered in the KPI base (report n°32) — all materials delivered via BIG by the 18 Aug deadline'}] },
   { id:'26_386', name:'Al Fahidi Fort — VVIP Event', client:'Talent (UAE)', prob:10,
-    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','a','a','a','a','l','','','','','','','','','',''],
+    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','a','a','a','a','l','','','','','','','','','','',''],
     events:[{w:32,t:'l',d:'Not Awarded — reported n°34 (10 Sep); no proposal submitted (pre-proposal stage: FAQ received, site visit pending)'}] },
   { id:'26_387', name:'Event District IO Ground Break', client:'DIEZ', extensions:1, prob:10,
-    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','a','a','c','','','','','','','','','','','',''] },
+    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','a','a','c','','','','','','','','','','','','',''] },
   { id:'26_388', name:'Villa Hegra Programming', client:'Villa Hegra', value:2167645, prob:25, valueSrc:'pitch budget 1 Oct · SAR 8,670,779 excl. VAT (9,971,395 incl.) × 25% · budget saved on submission day; submitted PDF is password-protected — open in Outlook to confirm', subDate:'2026-10-01',
-    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','a','a','a','a','a','u','s','','','','','','',''],
+    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','a','a','a','a','a','u','s','','','','','','','',''],
     events:[{w:35,t:'s',d:'Submitted 1 Oct — TP+FP · contract value ~SAR 8,670,579'}] },
   { id:'WestfieldRA', name:'Westfield Riyadh Art Strategy — Cultural Impact x Aimes', client:'Cenomi Centers', partner:'Cultural Impact', extensions:1, value:2871495, prob:25, valueSrc:'to confirm · weekly report n°35 SAR 11,485,981.23 (≈ 9.99M excl. VAT) × 25% · pitch budget: SAR 10,000,000 lump sum excl. VAT (Aimes 7.2M / Cultural Impact 2.8M) — joint total vs Aimes share to confirm', subDate:'2026-09-17',
-    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','a','u','a','a','s','','','','','','','','',''],
+    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','a','u','a','a','s','','','','','','','','','',''],
     events:[{w:33,t:'s',d:'Submitted 17 Sep — TP+FP · contract value SAR 11,485,981 (PDF ID 26_387)'}] },
   { id:'26_389', name:'Westfield Jeddah Opening Events', client:'Cenomi Centers', extensions:1, value:5675991, prob:25, valueSrc:'Teradix #81484 · SAR 26,109,557.66 incl. VAT entered on Teradix (ended 16 Sep) = premium option, SAR 22,703,963.18 excl. VAT (financial proposal 15 Sep) × 25% · lean option SAR 3,097,725.93 not the one entered', subDate:'2026-09-15',
-    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','a','a','a','s','','','','','','','','',''],
+    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','a','a','a','s','','','','','','','','','',''],
     events:[{w:33,t:'s',d:'Submitted 15 Sep — premium budget SAR 22,703,963 · lean budget SAR 3,097,726'}] },
   { id:'26_390', name:'KKIA Art Framework Agreement', client:'RAC', extensions:1, value:66989, prob:25, valueSrc:'financial proposal 27 Sep · rates per deliverable SAR 267,954.23 excl. VAT (308,147.37 incl.) × 25% · 3-year framework with no fixed contract value (SAR 30.8M = tender estimate, not our price) · provisional insurance allowance SAR 900,000 excl. not counted · email to Finance 13 Sep: SAR 305,176.27 (bid bond basis)', subDate:'2026-09-27',
-    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','a','a','u','s','','','','','','','',''],
+    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','a','a','u','s','','','','','','','','',''],
     events:[{w:34,t:'s',d:'Submitted 27 Sep — TP+FP · total contract value SAR 30,814,737 (counted in report n°36)'}] },
   { id:'26_391', name:'Diriyah Public Art Consultancy Services Framework', client:'Diriyah Company', partner:'Athr', extensions:6, prob:25, valueSrc:'rate card · fee schedule C11 (24 Oct): monthly rates per role SAR 42,064–137,104, no fixed contract value — counted 0 in the weighted pipeline', subDate:'2026-11-02',
-    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','a','a','a','a','u','u','u','u','u','s','',''],
+    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','a','a','a','a','u','u','u','u','u','s','','',''],
     events:[{w:40,t:'s',d:'Submitted 2 Nov — technical & financial proposals (PDF n°42) · Ariba PW-FA26-074 closed 2 Nov, Pending Selection · value TBC, to reconcile with NetSuite'}] },
   { id:'26_392', name:'King Fahd Glorious Qur\'an Printing Complex — Technical Proposal', client:'KFGQPC', partner:'Athr', prob:10,
-    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','a','a','a','a','a','','','','',''] },
+    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','a','a','a','a','a','','','','','',''] },
   { id:'26_394', name:'Expo 2030 PQQ — Exhibition Design', client:'Expo 2030 Riyadh', partner:'Athr (JV TBC)', extensions:1, prob:10,
-    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','u','u','s','','','','',''] },
+    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','u','u','s','','','','','',''] },
   { id:'26_393', name:'RCRC PQQ — RACS (Art Conservation, Preservation & Collection Registrar)', client:'RCRC', partner:'Athr (JV) · Richmond Engineering (revised PQQ)', extensions:1, prob:10,
-    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','u','u','s','','u','s','','','',''] },
+    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','u','u','s','','u','s','','','','',''] },
   { id:'26_395', name:'Framework Agreement — Artwork Loans & Acquisitions + Operational & Logistics Services (Museum of World Cultures)', client:'MOC', partner:'Athr', extensions:2, value:110942, prob:25, valueSrc:'financial proposal 7 Nov (Athr) · SAR 443,769.67 excl. VAT (510,335.12 incl.) × 25%', subDate:'2026-11-08',
-    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','a','u','u','u','s','',''],
+    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','a','u','u','u','s','','',''],
     events:[{w:40,t:'s',d:'Submitted 8 Nov w/ Athr — Ariba Doc257985616 (PDF n°42; Assia screenshot) · SAR 510,335.12 incl. VAT (443,769.67 excl.) · weighted SAR 110,942, to reconcile with NetSuite'}] },
   { id:'26_399', name:'RFI — Museum Development Public Artworks (Pre-Concept)', client:'Diriyah Company', prob:10,
-    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','a','s','','','',''] },
+    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','a','s','','','','',''] },
   { id:'Kidana', name:'Kidana Project — Al Mashaer public art (w/ One Works)', client:'Kidana', partner:'One Works', prob:10,
-    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','u','c','','','',''] },
+    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','u','c','','','','',''] },
   { id:'26_396', name:'NPUAE 2027 — Exhibition Construction (UAE Pavilion, La Biennale di Venezia)', client:'National Pavilion UAE', value:382664, prob:25, valueSrc:'financial proposal 8 Nov · AED 1,499,026.20 excl. VAT (incl. 10% contingency) ≈ SAR 1,530,656 × 25% · LOST (NPUAE 17 Nov · PDF n°44) · debrief 19 Nov: price ~3× the Slovenian winner', subDate:'2026-11-08',
-    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','a','a','s','','l'],
+    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','a','a','s','','l',''],
     events:[{w:40,t:'s',d:'Submitted 8 Nov by email to NPUAE (PDF n°42) · AED 1,499,026.20 excl. VAT ≈ SAR 1.53M · weighted ≈ SAR 382,664, to reconcile with NetSuite'},{w:42,t:'l',d:'Not selected — NPUAE email 17 Nov · LOST in PDF n°44 · debrief 19 Nov: methodology OK, price ~3× the Slovenian winner, limited experience beyond the KSA pavilions'}] },
   { id:'26_398', name:'Rehabilitation of the Ancillary Building & Establishment of the Central Bank of Kuwait Museum', client:'Central Bank of Kuwait', partner:'City General Trading & Contracting', prob:10,
-    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','a','a','u','a','a','a'] },
+    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','a','a','u','a','a','a','u'] },
   { id:'26_400', name:'Aramco Stadium — VIP Art Curation & Production', client:'Aramco Stadium', partner:'Cultural Impact', prob:25, valueSrc:'to confirm · submitted by Cultural Impact — ask Aya', subDate:'2026-10-29',
-    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','a','s','','',''],
+    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','a','s','','','',''],
     events:[{w:39,t:'s',d:'Submitted (PDF n°41) — curatorial proposal w/ Cultural Impact (Aya) for the VIP areas · value TBC, to reconcile with NetSuite'}] },
   // ── NEW W43 (PDF n°43) ──────────────────────────
   { id:'26_397', name:'Ramadan Season in Al Balad — leasing of event sites, AFC Asian Cup & Ramadan Season 2027', client:'Jeddah Historic District Program', partner:'Athr (lead)', prob:10,
-    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','a','a'] },
+    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','a','a','a'] },
   { id:'26_401', name:'Museum of Digital Art (MODA) — Strategic & Museum Advisory Services (RFQ 817172)', client:'Dubai Culture & Arts Authority', partner:'AEA Consulting (lead) · Cultural Impact', prob:10,
-    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','a','a'] },
+    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','a','a','c'] },
   { id:'26_402', name:'Asaan 2027 — Community Engagement Public Program', client:'Misk Foundation', prob:10,
-    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','a','a'] },
+    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','a','a','a'] },
   { id:'26_403', name:'Plancton Odyssée — Travelling Exhibition, Oman', client:'TBC (Oman)', partner:'CRÉO', prob:10,
-    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','a','a'] },
+    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','a','a','a'] },
   // ── NEW W44 (PDF n°44) ──────────────────────────
   { id:'26_403T', name:'Tuwaiq Sculpture 2027 — Operational Management Services', client:'RCRC', partner:'Athr', prob:10,
-    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','a'] },
+    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','a','a'] },
   // ── 2025 CARRY-OVER OUTCOMES ────────────────────
   { id:'25_332', name:'International Symposium on Electronic Arts', client:'Pre-tracking',
-    weeks:['','','l','w','w','w','l','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','',''],
+    weeks:['','','l','w','w','w','l','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','',''],
     events:[{w:2,t:'l',d:'Initially marked lost (W04)'},{w:3,t:'w',d:'Reclassified — curatorial scope awarded'},{w:6,t:'l',d:'Final loss — pricing above budget (W08)'}],
     carryover:true },
   { id:'25_334', name:'KSPF Art Strategy Development', client:'Pre-tracking',
-    weeks:['','','','','','','l','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','',''],
+    weeks:['','','','','','','l','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','',''],
     events:[{w:6,t:'l',d:'LOST — awarded to UAP'}],
     carryover:true },
   { id:'25_330', name:'KSA Regional Identities', client:'MOC', value:821122,
-    weeks:['a','a','','','','','','','a','a','a','','','','','','','','','','','','','','','','c','','','','','','','','','','','','','','','',''],
+    weeks:['a','a','','','','','','','a','a','a','','','','','','','','','','','','','','','','c','','','','','','','','','','','','','','','','',''],
     carryover:true },
   // ── CANCELLED / WITHDRAWN ──────────────────────
   { id:'26_346', name:'Al Fahidi Fort Rehabilitation', client:'DCAA',
-    weeks:['','a','c','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','',''] },
+    weeks:['','a','c','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','',''] },
   { id:'26_348', name:'Arabian Leopard Day — Stone Image', client:'Lavernksa',
-    weeks:['','','a','c','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','',''] },
+    weeks:['','','a','c','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','',''] },
   { id:'PQQ', name:'Riyadh Art PQQ — Op & Conservation', client:'RCRC',
-    weeks:['','','','','','','','','','','','','','','','a','a','a','','','','','','','','','','','','','','','','','','','','','','','','',''] },
+    weeks:['','','','','','','','','','','','','','','','a','a','a','','','','','','','','','','','','','','','','','','','','','','','','','',''] },
   { id:'Tunisia', name:'Activation in Tunisia', client:'Heritage Commission',
-    weeks:['','','','','','','','','a','c','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','',''] },
+    weeks:['','','','','','','','','a','c','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','',''] },
   { id:'CLM', name:'City Living Museum (25_318)', client:'Elevate mena', value:6311714,
-    weeks:['a','a','st','st','st','st','st','st','st','st','st','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','',''],
+    weeks:['a','a','st','st','st','st','st','st','st','st','st','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','',''],
     carryover:true },
   { id:'25_335', name:'Al Madina Lights Festival', client:'Rise Arabia', value:1423905,
-    weeks:['','a','a','st','st','st','st','st','st','st','st','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','',''],
+    weeks:['','a','a','st','st','st','st','st','st','st','st','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','',''],
     carryover:true },
   { id:'Qiddiya', name:'Qiddiya Artwork Fabrication', client:'Qiddiya',
-    weeks:['st','st','st','st','st','st','st','st','st','st','st','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','',''] }
+    weeks:['st','st','st','st','st','st','st','st','st','st','st','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','',''] },
+  // ── NEW W45 (PDF n°45) ──────────────────────────
+  { id:'26_404', name:'Museum Planning, Content, Collections & Visual Identity Consultancy — MODA (Tender 81 · RFQ 821853)', client:'Dubai Culture & Arts Authority', prob:10,
+    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','a'],
+    events:[] },
+  { id:'26_405', name:'Asaan Arts Courtyard', client:'Misk Foundation', prob:10,
+    weeks:['','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','','a'],
+    events:[] },
 ];
-
 const WEEK_LABELS = [
   { num:1,  range:'4 Jan' },  { num:3,  range:'18 Jan' },
   { num:4,  range:'25 Jan' }, { num:5,  range:'1 Feb' },
@@ -3185,7 +3278,7 @@ const WEEK_LABELS = [
   { num:14, range:'12 Apr' }, { num:15, range:'19 Apr' },
   { num:16, range:'26 Apr' }, { num:17, range:'3 May' },
   { num:18, range:'10 May' }, { num:19, range:'17 May' },
-  { num:20, range:'31 May' }, { num:21, range:'7 Jun' }, { num:22, range:'14 Jun' }, { num:23, range:'21 Jun' }, { num:24, range:'28 Jun' }, { num:25, range:'5 Jul' }, { num:26, range:'12 Jul' }, { num:27, range:'19 Jul' }, { num:28, range:'26 Jul' }, { num:29, range:'2 Aug' }, { num:30, range:'9 Aug' }, { num:31, range:'16 Aug' }, { num:32, range:'23 Aug' }, { num:33, range:'30 Aug' }, { num:34, range:'6 Sep' }, { num:35, range:'13 Sep' }, { num:36, range:'20 Sep' }, { num:37, range:'27 Sep' }, { num:38, range:'4 Oct' }, { num:39, range:'11 Oct' }, { num:40, range:'18 Oct' }, { num:41, range:'25 Oct' }, { num:42, range:'1 Nov' }, { num:43, range:'8 Nov' }, { num:44, range:'15 Nov' }
+  { num:20, range:'31 May' }, { num:21, range:'7 Jun' }, { num:22, range:'14 Jun' }, { num:23, range:'21 Jun' }, { num:24, range:'28 Jun' }, { num:25, range:'5 Jul' }, { num:26, range:'12 Jul' }, { num:27, range:'19 Jul' }, { num:28, range:'26 Jul' }, { num:29, range:'2 Aug' }, { num:30, range:'9 Aug' }, { num:31, range:'16 Aug' }, { num:32, range:'23 Aug' }, { num:33, range:'30 Aug' }, { num:34, range:'6 Sep' }, { num:35, range:'13 Sep' }, { num:36, range:'20 Sep' }, { num:37, range:'27 Sep' }, { num:38, range:'4 Oct' }, { num:39, range:'11 Oct' }, { num:40, range:'18 Oct' }, { num:41, range:'25 Oct' }, { num:42, range:'1 Nov' }, { num:43, range:'8 Nov' }, { num:44, range:'15 Nov' }, { num:45, range:'22 Nov' }
 ];
 
 // ─── KPI LISTS COMPUTATION ───────────────────────
@@ -3439,7 +3532,7 @@ function renderMasterGantt(){
     { label:'AUG 2026', cols:4, startIdx:27 },
     { label:'SEP 2026', cols:4, startIdx:31 },
     { label:'OCT 2026', cols:5, startIdx:35 },
-    { label:'NOV 2026', cols:2, startIdx:40 }
+    { label:'NOV 2026', cols:4, startIdx:40 }
   ];
 
   // Month header row (above week labels)
@@ -3536,11 +3629,12 @@ const MONTHLY_DATA = [
   { label:'Aug 2026', short:'Aug', sub:3, weeks:'W29 → W32', projects:'26_381 Venice Architecture Biennale (6 Aug) · 26_385 Oman Masterplan w/ BIG (18 Aug, counted n°32) · 26_383 SNM Activation & Ops (23 Aug) · LOST: 26_379 Incense Road · CANCELLED: 26_370 Vision 2030 · DECLINED: 26_387 Event District IO' },
   { label:'Sep 2026', short:'Sep', sub:3, weeks:'W33 → W36', projects:'26_389 Westfield Jeddah Opening Events (15 Sep) · Westfield Riyadh Art Strategy w/ Cultural Impact (17 Sep, SAR 11.5M) · 26_390 KKIA Art Framework (27 Sep, SAR 30.8M) · 3 LOST (n°34): 26_357 Sikka 2027, 26_354 Dubai Youth Performing Arts, 26_386 Al Fahidi VVIP · new RFPs: 26_391 Diriyah Public Art (9 Oct), 26_393 RCRC PQQ (1 Oct), 26_392 KFGQPC w/ Athr' },
   { label:'Oct 2026', short:'Oct', sub:3, weeks:'W37 → W41', projects:'26_388 Villa Hegra Programming (1 Oct, ~SAR 8.67M) · 26_384 AlUla Wonder of Arabia Rome (2 Oct, ~EUR 597K) · 26_393 RCRC PQQ as JV w/ Athr (not counted) · CANCELLED: 26_343 Etihad Museum (DCAA) · new: 26_394 Expo 2030 PQQ (due 10 Oct) · 26_391 Diriyah due 9 Oct → 20 Oct (W38: new 26_395 MOC Framework due 24 Oct, Expo PQQ → 13 Oct) · W40: LOST 26_366 KSAAL + 26_384 AWOA Rome · DGDA RFI 26_399 submitted 25 Oct · new: 26_396 NPUAE, 26_398 CBK, 26_400 Aramco Stadium · W41: SUBMITTED 26_400 Aramco Stadium (w/ Cultural Impact) + 26_234 Misk revised proposal (31 Oct) · Diriyah → 2 Nov · MOWC → 4 Nov' },
-  { label:'Nov 2026', short:'Nov', sub:3, weeks:'W42 → W44', projects:'LOST: 26_396 NPUAE (17 Nov) · 26_391 Diriyah Public Art Consultancy Framework (2 Nov) · 26_395 MOWC Framework Agreement w/ Athr (8 Nov, SAR 510,335 incl. VAT) · 26_396 NPUAE 2027 Exhibition Construction (8 Nov, AED 1,499,026 excl. VAT) · 26_398 CBK museum — 8 contractors, tender 17 Nov · W43: no submissions — new RFPs 26_397 Ramadan Season in Al Balad w/ Athr (3 Dec), 26_401 MODA (7 Dec), 26_402 Asaan 2027 (10 Dec), 26_403 Plancton Odyssée (CRÉO NDA) · CBK → 8 Dec, joint proposal w/ Barker Langham · Diriyah Technical PTC 01'},
+  { label:'Nov 2026', short:'Nov', sub:3, weeks:'W42 → W45', projects:'W45: no submissions — Diriyah revised TP 28 Nov, MODA advisory declined, DCAA Tender 81 GO (Aimes lead), new 26_405 Asaan Arts Courtyard · LOST: 26_396 NPUAE (17 Nov) · 26_391 Diriyah Public Art Consultancy Framework (2 Nov) · 26_395 MOWC Framework Agreement w/ Athr (8 Nov, SAR 510,335 incl. VAT) · 26_396 NPUAE 2027 Exhibition Construction (8 Nov, AED 1,499,026 excl. VAT) · 26_398 CBK museum — 8 contractors, tender 17 Nov · W43: no submissions — new RFPs 26_397 Ramadan Season in Al Balad w/ Athr (3 Dec), 26_401 MODA (7 Dec), 26_402 Asaan 2027 (10 Dec), 26_403 Plancton Odyssée (CRÉO NDA) · CBK → 8 Dec, joint proposal w/ Barker Langham · Diriyah Technical PTC 01'},
 ];
 
 // Map of week → list of projects submitted that week
 const WEEK_SUBMISSIONS = {
+  45: { count:0, projects:'No new submissions · 26_391 Diriyah revised TP + PTC submitted 28 Nov (revision, not counted) · DECLINED by Aimes: 26_401 MODA advisory (RFQ 817172) and the Westfield Riyadh expanded scope (out of scope) · GO: 26_404 DCAA Tender 81, Aimes leading (24 Dec) · new: 26_405 Asaan Arts Courtyard (9 Dec)' },
   44: { count:0, projects:'No new submissions · 26_234 Misk revised TP+FP 21 Nov (SAR 3.36M excl. — revision, not counted) · LOST: 26_396 NPUAE (17 Nov, price ~3× winner) · new: 26_403 Tuwaiq Sculpture 2027 (RCRC via Athr, due 13 Dec) · Westfield Riyadh: Cenomi RFP 83239 expands 81267 (resubmission)' },
   1:  { count:0, projects:'Cycle opens · Etihad Museum kickoff (Jan 7) · site visit Jan 12' },
   3:  { count:0, projects:'CLM Mayor meeting (Jan 22) · PQQ Framework Public Art Concepts' },
@@ -3680,7 +3774,7 @@ function renderSubmissionChart(){
 }
 
 // ─── REFERENCE DATE ────────────────────────────
-const REF_DATE = new Date('2026-11-19');
+const REF_DATE = new Date('2026-11-26');
 function daysBetween(d1, d2){ return Math.round((d2 - d1) / 86400000); }
 function fmtDate(iso){
   const d = new Date(iso);
@@ -3744,19 +3838,21 @@ const UPCOMING_DEADLINES = [
   { id:'26_398', name:'CBK Museum — joint creative workshop w/ Barker Langham (PDF n°44) · Held', client:'Central Bank of Kuwait', date:'2026-11-24', tbc:false, done:true },
   { id:'26_402', name:'Asaan 2027 — briefing meeting with Asaan (vision, venues, timing, budget) · Held (minutes, 26 Nov)', client:'Misk Foundation', date:'2026-11-25', tbc:false, done:true },
   { id:'26_403T', name:'Tuwaiq Sculpture 2027 — Aimes/Athr pre-kickoff · Held', client:'RCRC', date:'2026-11-25', tbc:false, done:true },
-  { id:'26_403T', name:'Tuwaiq Sculpture 2027 — Aimes/Athr kick-off (check-in Sun 29 Nov · recap 25 Nov)', client:'RCRC', date:'2026-11-27', tbc:false },
-  { id:'26_391', name:'Diriyah Public Art Consultancy Framework (PW-FA26-074) — Technical PTC 01 response, no prices (23:00 KSA · extended, DGDA Ariba 17 Nov)', client:'Diriyah Company', date:'2026-11-28', tbc:false },
+  { id:'26_403T', name:'Tuwaiq Sculpture 2027 — Aimes/Athr kick-off (check-in Sun 29 Nov · recap 25 Nov) · Held', client:'RCRC', date:'2026-11-27', tbc:false, done:true },
+  { id:'26_391', name:'Diriyah Public Art Consultancy Framework (PW-FA26-074) — PTC clarifications + revised technical proposal · Submitted 28 Nov, receipt confirmed by the client (PDF n°45)', client:'Diriyah Company', date:'2026-11-28', tbc:false, done:true },
+  { id:'26_398', name:'CBK Museum — final review meeting w/ Barker Langham ahead of the 1 Dec submission (PDF n°45)', client:'Central Bank of Kuwait', date:'2026-11-30', tbc:false },
   { id:'26_398', name:'CBK Museum — joint proposal w/ Barker Langham (lump-sum prices) to main contractors (tenders@ 17 Nov · SAK 18 & 24 Nov, evaluation criteria 2.6–5.6 shared; City asks earlier)', client:'Central Bank of Kuwait', date:'2026-12-01', tbc:false },
   { id:'26_402', name:'Asaan 2027 — Aimes to update the venue options (Diriyah Farm, At-Turaif, Mayadeen black box; Al Masmak dropped · minutes 26 Nov)', client:'Misk Foundation', date:'2026-12-02', tbc:false },
   { id:'26_388', name:'Villa Hegra Programming — contract award targeted end Nov / early Dec (Read AI recap, 23 Nov)', client:'Villa Hegra', date:'2026-12-03', tbc:true },
   { id:'26_397', name:'Ramadan Season in Al Balad — Jeddah Historic District · Athr lead (PDF n°43)', client:'Jeddah Historic District Program', date:'2026-12-03', tbc:false },
   { id:'26_403T', name:'Tuwaiq Sculpture 2027 — internal deadline (UAE office closed 2–3 Dec · recap 25 Nov)', client:'RCRC', date:'2026-12-06', tbc:false },
-  { id:'26_401', name:'MODA Dubai — Strategic & Museum Advisory RFP w/ AEA Consulting + Cultural Impact', client:'Dubai Culture & Arts Authority', date:'2026-12-07', tbc:false },
+  { id:'26_401', name:'MODA Dubai — Strategic & Museum Advisory RFP w/ AEA Consulting + Cultural Impact — participation declined (PDF n°45)', client:'Dubai Culture & Arts Authority', date:'2026-12-07', tbc:false, done:true },
   { id:'26_398', name:'CBK Museum — Tender 4/2024-2025 main tender closing · extended 17 Nov → 8 Dec, possible further extension once the minutes are issued (Al-Ghanim 12 Nov · KCPC 16 Nov · D&F Interiors 23 Nov · PDF n°43)', client:'Central Bank of Kuwait', date:'2026-12-08', tbc:false },
+  { id:'26_405', name:'Asaan Arts Courtyard — new RFP, documents under review (PDF n°45)', client:'Misk Foundation', date:'2026-12-09', tbc:false },
   { id:'26_402', name:'Asaan 2027 — Aimes target date for the creative + financial proposal (minutes 26 Nov)', client:'Misk Foundation', date:'2026-12-09', tbc:false },
   { id:'26_402', name:'Asaan 2027 — Community Engagement Public Program · proposal submission (PDF n°43)', client:'Misk Foundation', date:'2026-12-10', tbc:false },
   { id:'26_403T', name:'Tuwaiq Sculpture 2027 — Operational Management Services (RCRC, via Athr · 13:00 KSA, hand-delivered at RCRC HQ · PDF n°44)', client:'RCRC', date:'2026-12-13', tbc:false },
-  { id:'26_404', name:'DCAA — Museum Planning, Content, Collections & Visual Identity Consultancy for MODA (RFQ 821853 · Tender 81) · 23:59 Dubai · extension requested 24 Nov (GRP 26 Nov)', client:'Dubai Culture & Arts Authority', date:'2026-12-24', tbc:false }
+  { id:'26_404', name:'DCAA — Museum Planning, Content, Collections & Visual Identity Consultancy for MODA (RFQ 821853 · Tender 81) · 23:59 Dubai · GO confirmed, Aimes leading (PDF n°45) · extension requested 24 Nov', client:'Dubai Culture & Arts Authority', date:'2026-12-24', tbc:false }
 ];
 
 function renderDeadlineRadar(){
@@ -3880,7 +3976,7 @@ const FOLLOWUP = [
   { id:'26_389', closeOk:'Assia, 26 Nov', dbc:'TBC — no playbook rule (Cenomi)', client:'Cenomi Centers', bid:'Westfield Jeddah Opening Events (Teradix RFQ 81484)', type:'Private', owner:'Manal', sub:'2026-09-15', decision:'2026-09-20', decisionNote:'RFP selection date 19–20 Sep', last:null, lastNote:'None found — submitted via the Teradix portal',
     val:'SAR 22,703,963.18 excl. VAT, premium option (financial proposal 15 Sep) — to reconcile with NetSuite' },
   { id:'WestfieldRA', dbc:'Partner (Cultural Impact) · Manal', code:'26_387', client:'Cenomi Centers', bid:'Westfield Riyadh Art Strategy — RFP 81267 → 83239 (expanded scope)', type:'Private', partner:'Cultural Impact', owner:'Manal', ownerNote:'Aya (Cultural Impact) owns the client relationship', sub:'2026-09-17', last:{d:'2026-08-16', by:'tenders@ → Aya (Cultural Impact)'}, lastNote:'22 Nov Cenomi (Dowel Sanchez) → Aya: RFP 83239 expands 81267 — not in tenders@',
-    engaged:'Client engaged — Cenomi reminder 22 Nov; meetings 23–24 Nov (PDF n°44)', action:'Updated TP + CP on Teradix under RFP 83239 (Cultural Impact leads); forward Cenomi emails to tenders@', by:'deadline TBC',
+    check:'Expanded scope declined — original bid status to confirm', action:'PDF n°45: the expanded scope (RFP 83239) was declined as out of scope · confirm with Manal / Cultural Impact whether the 17 Sep bid under RFP 81267 is still being evaluated or should be closed', by:'TBC',
     codeFlag:'Code 26_387 also used for Event District IO Ground Break (DIEZ) — Manal: codes are not reused · flagged for Assia\'s check', val:'SAR 11,485,981.23 (BD report n°35) — joint total vs Aimes share TBC · to reconcile with NetSuite' },
   { id:'26_390', dbc:'TBC — no playbook rule (RAC)', client:'Riyadh Airports (RAC)', bid:'KKIA Art Framework Agreement', type:'Semi-gov', owner:'Manal', sub:'2026-09-27', last:{d:'2026-11-09', by:'tenders@ → RAC procurement'}, lastNote:'status follow-up, no reply',
     next:{d:'2026-11-30', t:'Next follow-up ≈ 30 Nov 2026 ('+FU_SRC+')'}, val:'SAR 267,954.23 excl. VAT, rates per deliverable (financial proposal 27 Sep) — to reconcile with NetSuite' },
@@ -3890,8 +3986,8 @@ const FOLLOWUP = [
     action:'Ask Cultural Impact (Aya) for status · Aramco supplier profile: GOSI certificate to renew', by:'29 Nov (policy table, 22 Nov)', val:'TBC (submitted by Cultural Impact)' },
   { id:'26_234', dbc:'TBC — no playbook rule (Misk)', code:'26_234 (PDF 26_364)', client:'Misk Foundation', bid:'Public Art Commission Program (MAR-NEG-1082)', type:null, owner:'TBC', ownerNote:'was Mohammed Hafiz (Athr) + Katy · tracker lead: Matt', sub:'2026-11-21', subNote:'revised TP+FP 21 Nov (first bid 10 Jun)', last:{d:'2026-11-21', by:'Misk Oracle portal'}, lastNote:'revised TP + FP',
     engaged:'Client engaged — revised TP+FP submitted 21 Nov at the client\'s request', action:'Client review; follow up on the artist meeting and site visit', by:'1 Dec', val:'SAR 3,361,747.18 excl. VAT (revised 21 Nov, PDF n°44) — to reconcile with NetSuite' },
-  { id:'26_391', dbc:'TBC — no playbook rule (Diriyah Company)', client:'Diriyah Company', bid:'Diriyah Public Art Consultancy Framework (PW-FA26-074) · JV w/ Athr', type:null, owner:'TBC', ownerNote:'was Katy · tracker lead: Hamza', sub:'2026-11-02', last:{d:'2026-11-15', by:'tenders@ → Khalid Algheriri'}, lastNote:'confirmed the PTC 01 meeting (held 17 Nov)',
-    engaged:'Client engaged — PTC 01 open; clarification meeting 17 Nov', action:'Submit the PTC 01 response (no prices); official channel only', by:'28 Nov, 23:00 KSA', val:'Rate card, no fixed contract value' },
+  { id:'26_391', dbc:'TBC — no playbook rule (Diriyah Company)', client:'Diriyah Company', bid:'Diriyah Public Art Consultancy Framework (PW-FA26-074) · JV w/ Athr', type:null, owner:'TBC', ownerNote:'was Katy · tracker lead: Hamza', sub:'2026-11-02', last:{d:'2026-11-28', by:'Ariba / tenders@ → Diriyah Company'}, lastNote:'PTC clarifications + revised technical proposal',
+    engaged:'Client engaged — PTC clarifications + revised TP submitted 28 Nov, receipt confirmed (PDF n°45)', action:'Await the evaluation; official channel only', by:'TBC', val:'Rate card, no fixed contract value' },
   { id:'26_395', dbc:'Partner (Athr) · Ignacio', client:'MOC', bid:'Museum of World Cultures — Framework Agreement', type:'Gov', partner:'Athr', owner:'Ignacio', ownerNote:'confirmed by Assia, 25 Nov', sub:'2026-11-08', last:null, lastNote:'Not checked — Athr-led (Ariba response 8 Nov)',
     val:'SAR 443,769.67 excl. VAT (financial proposal 7 Nov, Athr) — to reconcile with NetSuite' },
 ];
@@ -4777,7 +4873,7 @@ function bindDossierDelegation(){
 //     'check'  = value from weekly report or proposal — not yet confirmed in NetSuite
 //     'missing'= BD has no confirmed price → NetSuite cannot be updated yet
 //     'na'     = no fixed contract value (rate card / PQQ / RFI)
-const FIN_ASOF = '26 Nov 2026';
+const FIN_ASOF = '30 Nov 2026';
 const FINANCE = {
   // Awarded
   '26_353':{pitch:18528385, derived:false, orig:'NetSuite OPP-0247: WON · 100% · projected total SAR 18,528,385 · no value stated in the weekly reports', src:'NetSuite live 26 Nov', ns:'in', nsNote:'OPP-0247 · WON 100% · SAR 18,528,385 — matches', timing:'Contract signature TBC'},
@@ -4791,7 +4887,7 @@ const FINANCE = {
   '26_385':{pitch:516643, orig:'OMR 53,043.45 excl. VAT (60,999.97 incl.) · Aimes fee share only · 1 OMR = 9.74 SAR · no amount in the weekly reports', src:'Financial proposal 19 Aug', ns:'update', flag:'Not stated in a weekly report · proposal shows a 15% VAT line; Oman VAT is 5% — confirm. FX rate to confirm · no outcome since 19 Aug: final status via BIG (Template B) approved 26 Nov', nsNote:'OPP-0301: 595,359.71 with currency AED ≈ OMR 60,999.97 incl. VAT converted — align currency and VAT basis'},
   '26_388':{pitch:8670579, orig:'Report n°37: "approximately SAR 8,670,578.57" (VAT basis not stated) · pitch budget file: SAR 8,670,779 excl. / 9,971,395 incl.', src:'Weekly report n°37', ns:'update', flag:'Pitch budget file is SAR 200 higher than the report — confirm which is final', timing:'Award target end Nov / early Dec', nsNote:'OPP-0290 still Scope/BID received 10%, value 0 (customer: RCU) — move to Pitch submitted and enter the value'},
   '26_389':{pitch:22703963.18, orig:'Report n°35: "Premium budget: SAR 22,703,963.18 · Lean budget: SAR 3,097,725.93" · SAR 26,109,557.66 incl. VAT entered on Teradix #81484 (premium)', src:'Weekly report n°35 · Teradix', ns:'update', flag:'No client decision since 15 Sep: final status confirmation (Template B) approved 26 Nov', nsNote:'OPP-0289 still Scope/BID received 10%, value 0 — move to Pitch submitted and enter the value'},
-  'WestfieldRA':{pitch:11485981.23, orig:'Report n°35: "Contract value: SAR 11,485,981.23" · ≈ SAR 9.99M if VAT-inclusive · pitch budget SAR 10,000,000 lump sum (Aimes 7.2M / Cultural Impact 2.8M)', src:'Weekly report n°35', ns:'update', flag:'Will be superseded: Cenomi RFP 83239 expands the scope, updated proposal pending (n°44) · VAT basis and Aimes share vs joint total to confirm · PDF lists the ID as 26_387', nsNote:'OPP-0291 (26_387) still Scope/BID received 10%, value 0 — move to Pitch submitted and enter the value'},
+  'WestfieldRA':{pitch:11485981.23, orig:'Report n°35: "Contract value: SAR 11,485,981.23" · ≈ SAR 9.99M if VAT-inclusive · pitch budget SAR 10,000,000 lump sum (Aimes 7.2M / Cultural Impact 2.8M)', src:'Weekly report n°35', ns:'update', flag:'Expanded scope (RFP 83239) declined by Aimes as out of scope (n°45) — status of this 17 Sep bid to confirm · VAT basis and Aimes share vs joint total to confirm · PDF lists the ID as 26_387', nsNote:'OPP-0291 (26_387) still Scope/BID received 10%, value 0 — move to Pitch submitted and enter the value'},
   '26_390':{pitch:267954.23, orig:'SAR 308,147.37 incl. VAT · rates per deliverable (financial proposal 27 Sep) · bid-bond basis SAR 305,176.27 (email to Finance 13 Sep) · report n°36 states "total contract value of SAR 30,814,737"', src:'Financial proposal 27 Sep', ns:'update', flag:'Report n°36 says SAR 30,814,737 — the same digits as the proposal\'s 308,147.37 with the decimal point moved: confirm with Manal which is right (100× difference) · insurance allowance SAR 900,000 not counted', timing:'3-year framework', nsNote:'No opportunity in NetSuite — create'},
   '26_395':{pitch:443769.67, orig:'Report n°42: "Contract Value: 510,335.12 SAR" (VAT basis not stated; = incl. VAT per the financial proposal of 7 Nov) · Ariba Doc257985616 · submitted with Athr', src:'Weekly report n°42 · financial proposal 7 Nov', ns:'update', timing:'Framework agreement', nsNote:'No 2026 opportunity in NetSuite (OPP-0215 = the Dec 2025 bid 25_337, SAR 1,140,347) — create'},
   // Awaiting — no fixed value / price missing
