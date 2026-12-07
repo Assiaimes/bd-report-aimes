@@ -5128,7 +5128,7 @@ function finTable(rows, mode){
 // never from the BD reports or tenders@. When Ignacio shares it, set ONGOING_SRC.url / asof and copy its rows into ONGOING.
 // Row fields: id, project, client, lead (PM), phase, status ('ontrack'|'risk'|'late'|'hold'|'done'), progress (0–100),
 // next (next milestone), nextDate ('YYYY-MM-DD'), value (SAR, optional), notes. Missing fields show as "—".
-const ONGOING_SRC = { owner:'Ignacio', url:null, asof:null };
+const ONGOING_SRC = { owner:'Ignacio', url:'https://claude.ai/code/artifact/574f24dd-334d-49db-a3cc-c4448ecee73e', asof:null }; // link shared by Assia 7 Dec; rows come from its "Copy for dashboard" block
 const ONGOING = [];
 const OG_ST = {ontrack:'On track', risk:'At risk', late:'Delayed', hold:'On hold', done:'Completed'};
 
@@ -5140,7 +5140,7 @@ function renderOngoing(){
   const awarded = PROJECTS.filter(p=>!p.carryover && (p.events||[]).some(e=>e.t==='w'||e.t==='h'));
   const ref = awarded.length ? `<p class="og-ref">Awarded in the 2026 BD cycle (from the BD data, for reference): ${awarded.map(p=>`<b>${p.id}</b> ${p.name}`).join(' · ')}.</p>` : '';
   if(!ONGOING.length){
-    el.innerHTML = `<div class="og-empty"><b>Waiting for ${ONGOING_SRC.owner}'s artifact.</b><br>This tab lists the ongoing (delivery) projects and is updated only from the artifact ${ONGOING_SRC.owner} shares — project, client, PM, phase, status, progress, next milestone and notes. It will fill in as soon as the link is shared.</div>${ref}`;
+    el.innerHTML = `<div class="og-empty"><b>${ONGOING_SRC.url?'Linked to '+ONGOING_SRC.owner+'\'s artifact — waiting for the first rows.':'Waiting for '+ONGOING_SRC.owner+'\'s artifact.'}</b><br>This tab lists the ongoing (delivery) projects and is updated only from the artifact ${ONGOING_SRC.owner} shares — project, client, PM, phase, status, progress, next milestone and notes. It will fill in as soon as the link is shared.${ONGOING_SRC.url?` <a href="${ONGOING_SRC.url}" target="_blank" rel="noopener">Open ${ONGOING_SRC.owner}'s artifact ↗</a>`:''}</div>${ref}`;
     return;
   }
   const d = x => x ? fmtDate(x) : '—';
