@@ -5124,7 +5124,7 @@ function finTable(rows, mode){
 }
 
 // ─── ONGOING PROJECTS (delivery) ─────────────────
-// Source of truth: the artifact shared by Ignacio (Assia, 7 Dec 2026). This tab is ONLY updated from that artifact —
+// Source of truth: the artifact shared by Ignacio (Assia, 7 Dec 2026). Sync = Ignacio's "Copy for dashboard" block emailed to tenders@, subject "ONGOING PROJECTS UPDATE" (claude.ai blocks embedding; its database is not readable cross-org). This tab is ONLY updated from that artifact —
 // never from the BD reports or tenders@. When Ignacio shares it, set ONGOING_SRC.url / asof and copy its rows into ONGOING.
 // Row fields: id, project, client, lead (PM), phase, status ('ontrack'|'risk'|'late'|'hold'|'done'), progress (0–100),
 // next (next milestone), nextDate ('YYYY-MM-DD'), value (SAR, optional), notes. Missing fields show as "—".
@@ -5140,7 +5140,7 @@ function renderOngoing(){
   const awarded = PROJECTS.filter(p=>!p.carryover && (p.events||[]).some(e=>e.t==='w'||e.t==='h'));
   const ref = awarded.length ? `<p class="og-ref">Awarded in the 2026 BD cycle (from the BD data, for reference): ${awarded.map(p=>`<b>${p.id}</b> ${p.name}`).join(' · ')}.</p>` : '';
   if(!ONGOING.length){
-    el.innerHTML = `<div class="og-empty"><b>${ONGOING_SRC.url?'Linked to '+ONGOING_SRC.owner+'\'s artifact — waiting for the first rows.':'Waiting for '+ONGOING_SRC.owner+'\'s artifact.'}</b><br>This tab lists the ongoing (delivery) projects and is updated only from the artifact ${ONGOING_SRC.owner} shares — project, client, PM, phase, status, progress, next milestone and notes. It will fill in as soon as the link is shared.${ONGOING_SRC.url?` <a href="${ONGOING_SRC.url}" target="_blank" rel="noopener">Open ${ONGOING_SRC.owner}'s artifact ↗</a>`:''}</div>${ref}`;
+    el.innerHTML = `<div class="og-empty"><b>${ONGOING_SRC.url?'Linked to '+ONGOING_SRC.owner+'\'s artifact — waiting for the first rows.':'Waiting for '+ONGOING_SRC.owner+'\'s artifact.'}</b><br>This tab lists the ongoing (delivery) projects — project, client, PM, phase, status, progress, next milestone and notes — and is updated only from ${ONGOING_SRC.owner}'s artifact. Weekly sync (Assia, 7 Dec): ${ONGOING_SRC.owner} clicks <b>Copy for dashboard</b> in the artifact and emails the block to tenders@ with the subject <b>ONGOING PROJECTS UPDATE</b>; the Monday and Thursday dashboard runs load it here.${ONGOING_SRC.url?` <a href="${ONGOING_SRC.url}" target="_blank" rel="noopener">Open ${ONGOING_SRC.owner}'s artifact ↗</a>`:''}</div>${ref}`;
     return;
   }
   const d = x => x ? fmtDate(x) : '—';
