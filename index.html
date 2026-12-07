@@ -43,6 +43,13 @@ body{background:radial-gradient(ellipse at top left, rgba(200,169,81,.08), trans
 .nav-meta{padding:14px 22px;font-family:'JetBrains Mono',monospace;font-size:10px;color:rgba(244,241,234,.5);letter-spacing:.1em;text-transform:uppercase}
 
 .page{display:none}
+.og-empty{border:1px dashed var(--line);padding:28px 24px;margin:24px 0;font-size:13px;line-height:1.6;color:var(--ink-2);background:var(--paper)}
+.og-empty b{color:var(--ink)}
+.og-st{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:2px;color:#fff;white-space:nowrap}
+.og-st.ontrack{background:var(--ok)}.og-st.risk{background:var(--warn)}.og-st.late{background:var(--urgent)}.og-st.done{background:var(--won)}.og-st.hold{background:var(--stall)}
+.og-bar{height:5px;background:var(--line);margin-top:6px;min-width:70px}.og-bar span{display:block;height:100%;background:var(--accent-deep)}
+.og-ref{font-size:12px;color:var(--ink-2);margin-top:18px;line-height:1.6}
+.og-wrap{overflow-x:auto;margin-top:24px}
 .page.active{display:block;animation:fadeUp .35s ease}
 @keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 
@@ -851,6 +858,7 @@ tr.fu-red .fu-chip{background:var(--urgent)} tr.fu-amber .fu-chip{background:var
       <button class="nav-tab" data-page="timelines">Timelines</button>
       <button class="nav-tab" data-page="overall">Overall Data</button>
       <button class="nav-tab" data-page="finance">Finance</button>
+      <button class="nav-tab" data-page="ongoing">Ongoing Projects</button>
     </div>
     <div class="nav-search">
       <input type="text" id="globalSearch" placeholder="Search projects…" autocomplete="off">
@@ -1151,6 +1159,16 @@ tr.fu-red .fu-chip{background:var(--urgent)} tr.fu-amber .fu-chip{background:var
     <div id="financeView"></div>
   </div>
 
+  <div class="page" data-page="ongoing">
+    <div class="fin-head">
+      <div>
+        <h1 class="tl-page-title">Ongoing <em>Projects</em></h1>
+        <p class="tl-page-sub" style="margin-bottom:0" id="ongoingSub">Projects in delivery · source: Ignacio's artifact</p>
+      </div>
+    </div>
+    <div id="ongoingView"></div>
+  </div>
+
   <div class="foot">
     <div>Aimes · BD Weekly · Internal · Cycle 2026</div>
     <div>45 reports archived · W01 → W46 · 2026</div>
@@ -1191,7 +1209,7 @@ const REPORTS = [
       {id:'26_388',title:'Villa Hegra Programming',client:'Villa Hegra',status:'ontrack',deadline:'Updated BAFO sent 4 Dec · award pending',countdown:'awaiting',cd:'',detail:'The best and final offer was submitted on 2 December; awaiting client feedback (PDF n°46). Updated Best and Final Offer sent on 4 Dec, superseding the 2 Dec BAFO: SAR 6,395,728.57 excl. VAT (7,355,087.86 incl.) — the original SAR 8,670,778.57 less a SAR 2,275,050 scope adjustment; all Arts Festival performances excluded, the three exhibitions included for SAR 872,000, further reductions mainly on the cinema programme (Ignacio → TASAMA, 4 Dec; BAFO PDF dated 4 Dec). The first BAFO (SAR 8,070,778.57 excl. VAT) was sent by tenders@ on 2 Dec 15:16, within the 2 Dec 17:00 deadline (tenders@, 2 Dec). TASAMA had requested the BAFO on a revised scope on 30 Nov. Client review meeting held 23 November; award targeted end November / early December (Read AI recap, 23 Nov) — no decision yet. Submitted 1 Oct.'},
       {id:'26_391',title:'Diriyah Public Art Consultancy Services Framework',client:'Diriyah Company · JV w/ Athr',status:'ontrack',deadline:'PTC + revised TP submitted 28 Nov · evaluation',countdown:'awaiting',cd:'',ext:'PTC 01 21 → 28 Nov',detail:'PTC clarifications and the revised technical proposal were submitted on Saturday 28 November; the client has confirmed receipt (PDF n°45). Revision of the 2 Nov bid — not counted again.'},
       {id:'26_234',title:'Public Art Commission Program (MAR-NEG-1082)',client:'Misk Foundation',status:'ontrack',deadline:'Revised TP+FP submitted 21 Nov · client review',countdown:'awaiting',cd:'',ext:'Negotiation extended → 31 Oct · revised 21 Nov',detail:'Revised technical and financial proposals submitted on 21 November: SAR 3,361,747.18 excl. VAT (PDF n°44). Not mentioned in PDF n°45. On 30 Nov Misk opened and closed a short Oracle round MAR-NEG-1082-2 to upload the updated proposals ("No Action Required") — client review continues (Oracle notifications, 30 Nov).'},
-      {id:'SharjahPerfume',title:'Sharjah Perfume Museum',client:'Sharjah Creative Quarter · w/ Cultural Impact',status:'ontrack',deadline:'Submitted (W46) · awaiting',countdown:'awaiting',cd:'',detail:'Joint submission with Cultural Impact (PDF n°46) — counted as the week\'s new submission (Assia, 7 Dec). Submission date, fee and Aimes share not stated in the report and not found in tenders@ — to confirm with Aya (Cultural Impact) / Manal.'},
+      {id:'SharjahPerfume',title:'Sharjah Perfume Museum',client:'Sharjah Creative Quarter · w/ Cultural Impact',status:'ontrack',deadline:'Submitted (W46) · awaiting',countdown:'awaiting',cd:'',detail:'Joint submission with Cultural Impact (PDF n°46) — counted as the week\'s new submission (Assia, 7 Dec). Submission date, fee and Aimes share not stated in the report and not found in tenders@ — Ignacio to share them by email to tenders@ (Assia, 7 Dec).'},
       {id:'26_395',title:'Framework Agreement — Artwork Loans & Acquisitions + Operational & Logistics Services (Museum of World Cultures)',client:'MOC · w/ Athr',status:'ontrack',deadline:'Submitted 8 Nov 2026',countdown:'awaiting',cd:'',detail:'Submitted on Ariba 8 Nov with Athr. Partner-led follow-up (day 30 on 8 Dec).'},
       {id:'26_400',title:'Aramco Stadium — VIP Art Curation & Production',client:'Aramco Stadium · w/ Cultural Impact',status:'ontrack',deadline:'Submitted (W41)',countdown:'awaiting',cd:'',detail:'Curatorial proposal submitted with Cultural Impact. Value TBC. Aramco vendor profile: GOSI certificate expired — renewal required.'}
     ],
@@ -4106,7 +4124,7 @@ const FOLLOWUP = [
   { id:'26_395', dbc:'Partner (Athr) · Ignacio', client:'MOC', bid:'Museum of World Cultures — Framework Agreement', type:'Gov', partner:'Athr', owner:'Ignacio', ownerNote:'confirmed by Assia, 25 Nov', sub:'2026-11-08', last:null, lastNote:'Not checked — Athr-led (Ariba response 8 Nov)',
     val:'SAR 443,769.67 excl. VAT (financial proposal 7 Nov, Athr) — to reconcile with NetSuite' },
   { id:'SharjahPerfume', dbc:'Partner (Cultural Impact) · TBC', client:'Sharjah Creative Quarter', bid:'Sharjah Perfume Museum', type:null, partner:'Cultural Impact', owner:'TBC', sub:'2026-12-03', subNote:'week 29 Nov – 3 Dec (PDF n°46) — exact date TBC', last:null, lastNote:'Not in tenders@ — joint submission led with Cultural Impact',
-    action:'Confirm the end-client type (sets the cadence) and the Aimes owner of the Cultural Impact relationship; ask Aya for the submitted fee', by:'TBC', val:'TBC (joint submission with Cultural Impact)' },
+    action:'Ignacio to email tenders@ with the submission date, fee, Aimes share, end-client type (sets the cadence) and the Aimes owner of the Cultural Impact relationship (Assia, 7 Dec)', by:'TBC', val:'TBC (joint submission with Cultural Impact)' },
 ];
 // Removed 24 Nov (per meeting with Manal): 26_356 Westfield by Cenomi — Jeddah & Riyadh (Apr 2026) — superseded by the two later bids 26_389 (Jeddah) and 26_387 (Riyadh); stays in the KPI base, no follow-up row.
 
@@ -5003,7 +5021,7 @@ const FINANCE = {
   '26_381':{pitch:16714030.53, orig:'SAR 17,900,000 incl. VAT (mixed VAT) · pricing model 6 Aug · no amount in the weekly reports', src:'Pricing model 6 Aug', ns:'in', flag:'Not stated in a weekly report · portal-submitted figure to confirm', timing:'La Biennale di Venezia 2027', nsNote:'OPP-0295: Pitch submitted 25% · SAR 17,900,000 (= the incl. VAT figure) — matches'},
   '26_383':{pitch:4282215.10, orig:'Report n°31: "Contract Value: SAR 4,282,215.10" (VAT basis not stated) · SAR 4,924,547.36 incl. VAT per financial proposal 23 Aug · margin 26%', src:'Weekly report n°31', ns:'in', flag:'Unofficial loss — awarded to the incumbent as an extension, no official notice (Manal, 24 Nov) · still counted as awaiting until confirmed', nsNote:'OPP-0294: Pitch submitted 25% · SAR 4,282,215.10 — matches (outcome to update once the loss is official)'},
   '26_385':{pitch:516643, orig:'OMR 53,043.45 excl. VAT (60,999.97 incl.) · Aimes fee share only · 1 OMR = 9.74 SAR · no amount in the weekly reports', src:'Financial proposal 19 Aug', ns:'update', flag:'Not stated in a weekly report · proposal shows a 15% VAT line; Oman VAT is 5% — confirm. FX rate to confirm · no outcome since 19 Aug: final status via BIG (Template B) approved 26 Nov', nsNote:'OPP-0301: 595,359.71 with currency AED ≈ OMR 60,999.97 incl. VAT converted — align currency and VAT basis'},
-  '26_388':{pitch:6395728.57, orig:'Updated BAFO 4 Dec ("Rebalanced"): SAR 6,395,728.57 excl. VAT (7,355,087.86 incl.) = original SAR 8,670,778.57 less a SAR 2,275,050 scope adjustment (all Arts Festival performances excluded; three exhibitions SAR 872,000) · earlier: BAFO 2 Dec SAR 8,070,778.57 excl. (9,281,395.36 incl.) · report n°37 "approximately SAR 8,670,578.57" (VAT basis not stated) · pitch budget file SAR 8,670,779 excl. / 9,971,395 incl.', src:'Updated BAFO 4 Dec (Ignacio → TASAMA, tenders@)', ns:'update', flag:'Updated BAFO not yet stated in a weekly report · the BAFO states the original offer as SAR 8,670,778.57, so the n°37 figure (8,670,578.57) looks like a typo', timing:'Award pending after the 4 Dec BAFO', nsNote:'OPP-0290 still Scope/BID received 10%, value 0 (customer: RCU) — move to Pitch submitted and enter the updated BAFO value SAR 6,395,728.57'},
+  '26_388':{pitch:6395728.57, orig:'Updated BAFO 4 Dec ("Rebalanced"): SAR 6,395,728.57 excl. VAT (7,355,087.86 incl.) = original SAR 8,670,778.57 less a SAR 2,275,050 scope adjustment (all Arts Festival performances excluded; three exhibitions SAR 872,000) · earlier: BAFO 2 Dec SAR 8,070,778.57 excl. (9,281,395.36 incl.) · report n°37 "approximately SAR 8,670,578.57" (VAT basis not stated) · pitch budget file SAR 8,670,779 excl. / 9,971,395 incl.', src:'Updated BAFO 4 Dec (Ignacio → TASAMA, tenders@)', ns:'update', flag:'Updated BAFO of 4 Dec confirmed as the Finance value by Assia (7 Dec) — report n°46 mentions only the 2 Dec BAFO · the BAFO states the original offer as SAR 8,670,778.57, so the n°37 figure (8,670,578.57) looks like a typo', timing:'Award pending after the 4 Dec BAFO', nsNote:'OPP-0290 still Scope/BID received 10%, value 0 (customer: RCU) — move to Pitch submitted and enter the updated BAFO value SAR 6,395,728.57'},
   '26_389':{pitch:22703963.18, orig:'Report n°35: "Premium budget: SAR 22,703,963.18 · Lean budget: SAR 3,097,725.93" · SAR 26,109,557.66 incl. VAT entered on Teradix #81484 (premium)', src:'Weekly report n°35 · Teradix', ns:'update', flag:'No client decision since 15 Sep: final status confirmation (Template B) approved 26 Nov', nsNote:'OPP-0289 still Scope/BID received 10%, value 0 — move to Pitch submitted and enter the value'},
   'WestfieldRA':{pitch:11485981.23, orig:'Report n°35: "Contract value: SAR 11,485,981.23" · ≈ SAR 9.99M if VAT-inclusive · pitch budget SAR 10,000,000 lump sum (Aimes 7.2M / Cultural Impact 2.8M)', src:'Weekly report n°35', ns:'update', flag:'Expanded scope (RFP 83239) declined by Aimes as out of scope (n°45) — status of this 17 Sep bid to confirm · VAT basis and Aimes share vs joint total to confirm · PDF lists the ID as 26_387', nsNote:'OPP-0291 (26_387) still Scope/BID received 10%, value 0 — move to Pitch submitted and enter the value'},
   '26_390':{pitch:267954.23, orig:'SAR 308,147.37 incl. VAT · rates per deliverable (financial proposal 27 Sep) · bid-bond basis SAR 305,176.27 (email to Finance 13 Sep) · report n°36 states "total contract value of SAR 30,814,737"', src:'Financial proposal 27 Sep', ns:'update', flag:'Report n°36 says SAR 30,814,737 — the same digits as the proposal\'s 308,147.37 with the decimal point moved: confirm with Manal which is right (100× difference) · insurance allowance SAR 900,000 not counted', timing:'3-year framework', nsNote:'No opportunity in NetSuite — create'},
@@ -5014,7 +5032,7 @@ const FINANCE = {
   '26_368':{pitch:null, orig:'Price held by BIG', src:'—', ns:'missing', flag:'Ask BIG / Ignacio for the submitted fee · no outcome since 9 Jun: final status via BIG (Template B) approved 26 Nov', nsNote:'OPP-0282: Pitch submitted 25%, value 0'},
   '26_369':{pitch:null, orig:'Price held by Hwadi (lead)', src:'—', ns:'missing', flag:'Ask Hwadi / Ignacio for the submitted fee · likely cancelled — Ignacio to check with Hwadi', nsNote:'Only OPP-0271 "International Film Criticism Conference 2026" as Lead, no code, no value'},
   '26_400':{pitch:null, orig:'Submitted by Cultural Impact', src:'—', ns:'missing', flag:'Ask Aya (Cultural Impact) for the submitted fee', nsNote:'No opportunity in NetSuite — create'},
-  'SharjahPerfume':{pitch:null, orig:'Report n°46: "Joint submission with Cultural Impact" — no value stated', src:'Weekly report n°46', ns:'missing', flag:'New W46 submission (Assia, 7 Dec) — ask Aya (Cultural Impact) / Manal for the submitted fee, the Aimes share and the submission date', nsNote:'No opportunity in NetSuite — create'},
+  'SharjahPerfume':{pitch:null, orig:'Report n°46: "Joint submission with Cultural Impact" — no value stated', src:'Weekly report n°46', ns:'missing', flag:'New W46 submission (Assia, 7 Dec) — Ignacio to share by email to tenders@ the submission date, fee, Aimes share, client type and the Aimes owner of the Cultural Impact relationship (Assia, 7 Dec)', nsNote:'No opportunity in NetSuite — create'},
   '26_393':{pitch:null, orig:'Pre-qualification (PQQ) — no price', src:'—', ns:'na', nsNote:'No opportunity in NetSuite'},
   '26_394':{pitch:null, orig:'Pre-qualification (PQQ) — no price', src:'—', ns:'na', nsNote:'No opportunity in NetSuite'},
   '26_399':{pitch:null, orig:'RFI — no price', src:'—', ns:'na', nsNote:'No opportunity in NetSuite'},
@@ -5102,6 +5120,37 @@ function finTable(rows, mode){
         <td>${nsCell(r)}</td>
       </tr>`;}).join('')}
     </tbody></table>`;
+}
+
+// ─── ONGOING PROJECTS (delivery) ─────────────────
+// Source of truth: the artifact shared by Ignacio (Assia, 7 Dec 2026). This tab is ONLY updated from that artifact —
+// never from the BD reports or tenders@. When Ignacio shares it, set ONGOING_SRC.url / asof and copy its rows into ONGOING.
+// Row fields: id, project, client, lead (PM), phase, status ('ontrack'|'risk'|'late'|'hold'|'done'), progress (0–100),
+// next (next milestone), nextDate ('YYYY-MM-DD'), value (SAR, optional), notes. Missing fields show as "—".
+const ONGOING_SRC = { owner:'Ignacio', url:null, asof:null };
+const ONGOING = [];
+const OG_ST = {ontrack:'On track', risk:'At risk', late:'Delayed', hold:'On hold', done:'Completed'};
+
+function renderOngoing(){
+  const el = document.getElementById('ongoingView');
+  if(!el) return;
+  const sub = document.getElementById('ongoingSub');
+  if(sub) sub.textContent = 'Projects in delivery · source: '+ONGOING_SRC.owner+'\'s artifact'+(ONGOING_SRC.asof?' · as of '+ONGOING_SRC.asof:' · not yet shared');
+  const awarded = PROJECTS.filter(p=>!p.carryover && (p.events||[]).some(e=>e.t==='w'||e.t==='h'));
+  const ref = awarded.length ? `<p class="og-ref">Awarded in the 2026 BD cycle (from the BD data, for reference): ${awarded.map(p=>`<b>${p.id}</b> ${p.name}`).join(' · ')}.</p>` : '';
+  if(!ONGOING.length){
+    el.innerHTML = `<div class="og-empty"><b>Waiting for ${ONGOING_SRC.owner}'s artifact.</b><br>This tab lists the ongoing (delivery) projects and is updated only from the artifact ${ONGOING_SRC.owner} shares — project, client, PM, phase, status, progress, next milestone and notes. It will fill in as soon as the link is shared.</div>${ref}`;
+    return;
+  }
+  const d = x => x ? fmtDate(x) : '—';
+  const rows = ONGOING.map(r=>`<tr${PROJECTS.some(p=>p.id===r.id)?` class="clickable-proj" data-pid="${r.id}"`:''}>
+      <td>${r.id?`<span class="ag-id">${r.id}</span>`:''}<span class="ag-name">${r.project||'—'}</span></td>
+      <td>${r.client||'—'}</td><td>${r.lead||'—'}</td><td>${r.phase||'—'}</td>
+      <td>${r.status?`<span class="og-st ${r.status}">${OG_ST[r.status]||r.status}</span>`:'—'}</td>
+      <td class="r">${r.progress!=null?r.progress+'%<div class="og-bar"><span style="width:'+Math.max(0,Math.min(100,r.progress))+'%"></span></div>':'—'}</td>
+      <td>${r.next||'—'}<span class="ag-note">${d(r.nextDate)}</span></td>
+      <td>${r.notes||''}</td></tr>`).join('');
+  el.innerHTML = `<div class="og-wrap"><table class="aging-table"><thead><tr><th>Project</th><th>Client</th><th>PM</th><th>Phase</th><th>Status</th><th class="r">Progress</th><th>Next milestone</th><th>Notes</th></tr></thead><tbody>${rows}</tbody></table></div>${ONGOING_SRC.url?`<p class="og-ref">Source: <a href="${ONGOING_SRC.url}" target="_blank" rel="noopener">${ONGOING_SRC.owner}'s artifact</a>${ONGOING_SRC.asof?' · synced '+ONGOING_SRC.asof:''}</p>`:''}${ref}`;
 }
 
 function renderFinance(){
@@ -5205,6 +5254,7 @@ function init(){
   bindChartToggle();
   renderWeightedPipeline();
   renderFinance();
+  renderOngoing();
   renderLifecycleMacros();
   renderClientList();
   renderAgingTracker();
