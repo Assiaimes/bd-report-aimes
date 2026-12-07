@@ -43,13 +43,26 @@ body{background:radial-gradient(ellipse at top left, rgba(200,169,81,.08), trans
 .nav-meta{padding:14px 22px;font-family:'JetBrains Mono',monospace;font-size:10px;color:rgba(244,241,234,.5);letter-spacing:.1em;text-transform:uppercase}
 
 .page{display:none}
-.og-empty{border:1px dashed var(--line);padding:28px 24px;margin:24px 0;font-size:13px;line-height:1.6;color:var(--ink-2);background:var(--paper)}
+.og-empty{border:1px dashed var(--line-strong);padding:28px 24px;margin:24px 0;font-size:13px;line-height:1.6;color:var(--ink-2);background:var(--paper)}
 .og-empty b{color:var(--ink)}
-.og-st{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:2px;color:#fff;white-space:nowrap}
-.og-st.ontrack{background:var(--ok)}.og-st.risk{background:var(--warn)}.og-st.late{background:var(--urgent)}.og-st.done{background:var(--won)}.og-st.hold{background:var(--stall)}
-.og-bar{height:5px;background:var(--line);margin-top:6px;min-width:70px}.og-bar span{display:block;height:100%;background:var(--accent-deep)}
-.og-ref{font-size:12px;color:var(--ink-2);margin-top:18px;line-height:1.6}
-.og-wrap{overflow-x:auto;margin-top:24px}
+.og-sum{margin:28px 0 22px}
+.og-bar{display:flex;height:6px;background:var(--line);overflow:hidden}
+.og-bar span{display:block;height:100%}
+.og-legend{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--ink-2)}
+.og-legend i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:7px;vertical-align:middle}
+.og-legend .esc{color:var(--urgent)}
+.og-group{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2);margin:26px 0 12px}
+.og-group:first-child{margin-top:0}
+.card .og-meta{font-size:11px;font-family:'JetBrains Mono',monospace;letter-spacing:.05em;color:var(--ink-2);text-transform:uppercase;line-height:1.5}
+.card .og-notes{font-size:14px;color:var(--ink);line-height:1.55;overflow-wrap:anywhere}
+.card .og-next{background:var(--paper-2);padding:10px 14px;font-size:13px;line-height:1.5;color:var(--ink);overflow-wrap:anywhere}
+.card .og-next b{display:block;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-deep);font-weight:500;margin-bottom:3px}
+.card .og-lead{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--ink-2)}
+.card .og-esc{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.12em;text-transform:uppercase;background:var(--urgent);color:#fff;padding:3px 8px}
+.card .og-prog{height:4px;background:var(--line)}.card .og-prog span{display:block;height:100%;background:var(--accent-deep)}
+.og-src{font-size:12px;color:var(--ink-2);margin-top:22px;line-height:1.6}
+.og-ref{font-size:12px;color:var(--ink-2);margin-top:6px;line-height:1.6}
+@media (max-width:640px){#ongoingView .cards{grid-template-columns:1fr}}
 .page.active{display:block;animation:fadeUp .35s ease}
 @keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 
@@ -5124,10 +5137,11 @@ function finTable(rows, mode){
 }
 
 // ─── ONGOING PROJECTS (delivery) ─────────────────
-// Source of truth: the artifact shared by Ignacio (Assia, 7 Dec 2026). Sync = Ignacio's "Copy for dashboard" block emailed to tenders@, subject "ONGOING PROJECTS UPDATE" (claude.ai blocks embedding; its database is not readable cross-org). This tab is ONLY updated from that artifact —
+// Source of truth: the artifact shared by Ignacio (Assia, 7 Dec 2026). Sync = Assia copies Ignacio's "Copy for dashboard" block every Monday and pastes it to Claude, who replaces the block below (claude.ai blocks embedding; its database is not readable cross-org). This tab is ONLY updated from that artifact —
 // never from the BD reports or tenders@. When Ignacio shares it, set ONGOING_SRC.url / asof and copy its rows into ONGOING.
 // Row fields: id, project, client, lead (PM), phase, status ('ontrack'|'risk'|'late'|'hold'|'done'), progress (0–100),
 // next (next milestone), nextDate ('YYYY-MM-DD'), value (SAR, optional), notes. Missing fields show as "—".
+// ===== ONGOING BLOCK START — replace everything down to ONGOING BLOCK END with Ignacio's "Copy for dashboard" block =====
 const ONGOING_SRC = {"owner": "Ignacio", "url": "https://claude.ai/code/artifact/574f24dd-334d-49db-a3cc-c4448ecee73e", "asof": "7 Dec 2026"}; // block from Ignacio's "Copy for dashboard" (pasted by Assia, 7 Dec); his link: https://claude.ai/artifact/BnKKLean4oTzH7eD1FpYAZ
 const ONGOING = [
   {"id": "26_374", "project": "Public Art Abu Dhabi (Biennale)", "client": "DCT Abu Dhabi", "lead": "Michelle Guerin", "phase": "Installed", "status": "ontrack", "next": "Artist sign-off on Kapwani.", "nextDate": "", "notes": "All six works installed, Kapwani last. Captions awaiting client approval before posting."},
@@ -5144,7 +5158,23 @@ const ONGOING = [
   {"id": "", "project": "Cityscape", "client": "E9", "lead": "Ignacio Ramos", "phase": "Dispute", "status": "risk", "next": "Hall 1 update for Jasim. E9 meeting tomorrow at 14:00 UAE.", "nextDate": "2026-12-08", "notes": "Escalate. E9 is suing. We are sizing what can be discounted for undelivered scope. No snag lists or claims on SharePoint."},
   {"id": "", "project": "Riyadh workshop", "client": "Aimes", "lead": "Linda Hamzah", "phase": "Planning", "status": "ontrack", "next": "Review the timeline with Jim and confirm whether he joins as consultant or client.", "nextDate": "", "notes": "Savings case being built on the Kapwani and Nari Ward fabrications, scaled for Misk."}
 ];
+// ===== ONGOING BLOCK END =====
 const OG_ST = {ontrack:'On track', risk:'At risk', late:'Delayed', hold:'On hold', done:'Completed'};
+const OG_CARD = {ontrack:'ontrack', risk:'trouble', late:'urgent', hold:'stalled', done:'won'};   // reuse the Active Projects card colours
+const OG_COLOR = {ontrack:'var(--ok)', risk:'var(--warn)', late:'var(--urgent)', hold:'var(--stall)', done:'var(--won)'};
+// Groups follow Ignacio's artifact. A row may carry its own `group`; otherwise it is derived from `phase`.
+const OG_GROUPS = ['In delivery','Mobilising','Closing out and collection','Operations'];
+function ogGroup(r){
+  if(r.group) return String(r.group);
+  const ph = String(r.phase||'').toLowerCase();
+  if(/collect|close-?out|closing|dispute|invoic|payment|claim/.test(ph)) return 'Closing out and collection';
+  if(/mobilis|mobiliz|award|kick-?off|contract|onboard|pre-?prod/.test(ph)) return 'Mobilising';
+  if(/plan|operation|internal|setup|set-up/.test(ph)) return 'Operations';
+  return 'In delivery';
+}
+const ogEsc = v => String(v==null?'':v).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ogIsEsc = r => /^\s*escalat/i.test(r.notes||'');
+let ogFilter = 'all';
 
 function renderOngoing(){
   const el = document.getElementById('ongoingView');
@@ -5153,19 +5183,49 @@ function renderOngoing(){
   if(sub) sub.textContent = 'Projects in delivery · source: '+ONGOING_SRC.owner+'\'s artifact'+(ONGOING_SRC.asof?' · as of '+ONGOING_SRC.asof:' · not yet shared');
   const awarded = PROJECTS.filter(p=>!p.carryover && (p.events||[]).some(e=>e.t==='w'||e.t==='h'));
   const ref = awarded.length ? `<p class="og-ref">Awarded in the 2026 BD cycle (from the BD data, for reference): ${awarded.map(p=>`<b>${p.id}</b> ${p.name}`).join(' · ')}.</p>` : '';
-  if(!ONGOING.length){
-    el.innerHTML = `<div class="og-empty"><b>${ONGOING_SRC.url?'Linked to '+ONGOING_SRC.owner+'\'s artifact — waiting for the first rows.':'Waiting for '+ONGOING_SRC.owner+'\'s artifact.'}</b><br>This tab lists the ongoing (delivery) projects — project, client, PM, phase, status, progress, next milestone and notes — and is updated only from ${ONGOING_SRC.owner}'s artifact. Weekly sync (Assia, 7 Dec): ${ONGOING_SRC.owner} clicks <b>Copy for dashboard</b> in the artifact and emails the block to tenders@ with the subject <b>ONGOING PROJECTS UPDATE</b>; the Monday and Thursday dashboard runs load it here.${ONGOING_SRC.url?` <a href="${ONGOING_SRC.url}" target="_blank" rel="noopener">Open ${ONGOING_SRC.owner}'s artifact ↗</a>`:''}</div>${ref}`;
+  const srcLine = ONGOING_SRC.url ? `<p class="og-src">Source: <a href="${ogEsc(ONGOING_SRC.url)}" target="_blank" rel="noopener">${ogEsc(ONGOING_SRC.owner)}'s artifact ↗</a>${ONGOING_SRC.asof?' · as of '+ogEsc(ONGOING_SRC.asof):''} · updated weekly by Assia (Copy for dashboard)</p>` : '';
+  const rows = ONGOING.filter(r=>r && (r.project||r.id)).map((r,i)=>({...r, _st: OG_ST[r.status]?r.status:'ontrack', _g: ogGroup(r), _i:i}));
+  if(!rows.length){
+    el.innerHTML = `<div class="og-empty"><b>Waiting for ${ogEsc(ONGOING_SRC.owner)}'s update.</b><br>This tab lists the ongoing (delivery) projects and is updated weekly from ${ogEsc(ONGOING_SRC.owner)}'s artifact (Copy for dashboard).${ONGOING_SRC.url?` <a href="${ogEsc(ONGOING_SRC.url)}" target="_blank" rel="noopener">Open the artifact ↗</a>`:''}</div>${ref}`;
     return;
   }
-  const d = x => x ? fmtDate(x) : '—';
-  const rows = ONGOING.map(r=>`<tr${PROJECTS.some(p=>p.id===r.id)?` class="clickable-proj" data-pid="${r.id}"`:''}>
-      <td>${r.id?`<span class="ag-id">${r.id}</span>`:''}<span class="ag-name">${r.project||'—'}</span></td>
-      <td>${r.client||'—'}</td><td>${r.lead||'—'}</td><td>${r.phase||'—'}</td>
-      <td>${r.status?`<span class="og-st ${r.status}">${OG_ST[r.status]||r.status}</span>`:'—'}</td>
-      <td class="r">${r.progress!=null?r.progress+'%<div class="og-bar"><span style="width:'+Math.max(0,Math.min(100,r.progress))+'%"></span></div>':'—'}</td>
-      <td>${r.next||'—'}<span class="ag-note">${d(r.nextDate)}</span></td>
-      <td>${r.notes||''}</td></tr>`).join('');
-  el.innerHTML = `<div class="og-wrap"><table class="aging-table"><thead><tr><th>Project</th><th>Client</th><th>PM</th><th>Phase</th><th>Status</th><th class="r">Progress</th><th>Next milestone</th><th>Notes</th></tr></thead><tbody>${rows}</tbody></table></div>${ONGOING_SRC.url?`<p class="og-ref">Source: <a href="${ONGOING_SRC.url}" target="_blank" rel="noopener">${ONGOING_SRC.owner}'s artifact</a>${ONGOING_SRC.asof?' · synced '+ONGOING_SRC.asof:''}</p>`:''}${ref}`;
+  // summary bar
+  const cnt = k => rows.filter(r=>r._st===k).length;
+  const order = ['ontrack','risk','late','hold','done'];
+  const nEsc = rows.filter(ogIsEsc).length;
+  const bar = order.filter(k=>cnt(k)).map(k=>`<span style="width:${cnt(k)/rows.length*100}%;background:${OG_COLOR[k]}"></span>`).join('');
+  const legend = order.filter(k=>cnt(k)).map(k=>`<span><i style="background:${OG_COLOR[k]}"></i>${cnt(k)} ${OG_ST[k]}</span>`).join('') + (nEsc?`<span class="esc">${nEsc} to escalate</span>`:'');
+  // filters
+  const groups = [...OG_GROUPS.filter(g=>rows.some(r=>r._g===g)), ...[...new Set(rows.map(r=>r._g))].filter(g=>!OG_GROUPS.includes(g))];
+  const chips = [['all','All'], ...(nEsc?[['esc','Escalate']]:[]), ...groups.map(g=>['g:'+g,g])];
+  if(!chips.some(c=>c[0]===ogFilter)) ogFilter='all';
+  const shown = r => ogFilter==='all' || (ogFilter==='esc' ? ogIsEsc(r) : 'g:'+r._g===ogFilter);
+  const card = r => {
+    const pid = PROJECTS.some(p=>p.id===r.id) ? r.id : '';
+    const prog = (r.progress!=null && r.progress!=='' && !isNaN(r.progress)) ? Math.max(0,Math.min(100,Number(r.progress))) : null;
+    const meta = [r.client, r.phase].filter(Boolean).map(ogEsc).join(' · ');
+    return `<div class="card" data-status="${OG_CARD[r._st]}">
+      <div class="card-top"><span class="card-id${pid?' clickable-proj':''}"${pid?` data-pid="${ogEsc(pid)}"`:''}>${ogEsc(r.id)||'&nbsp;'}</span><span class="card-status"><span class="dot"></span>${OG_ST[r._st]}</span></div>
+      <h3 class="card-title">${ogEsc(r.project)}</h3>
+      ${meta?`<div class="og-meta">${meta}</div>`:''}
+      ${prog!=null?`<div class="og-prog" title="${prog}%"><span style="width:${prog}%"></span></div>`:''}
+      ${r.notes?`<div class="og-notes">${ogEsc(r.notes)}</div>`:''}
+      ${(r.next||r.nextDate)?`<div class="og-next"><b>Next${r.nextDate?' · '+ogEsc(/^\d{4}-\d{2}-\d{2}$/.test(r.nextDate)?fmtDate(r.nextDate):r.nextDate):''}</b>${ogEsc(r.next||'')}</div>`:''}
+      <div class="card-foot"><span class="og-lead">${ogEsc(r.lead)||'Lead TBC'}${r.value?' · '+ogEsc(r.value):''}</span>${ogIsEsc(r)?'<span class="og-esc">Escalate</span>':''}</div>
+    </div>`;
+  };
+  const sections = groups.map(g=>{
+    const gr = rows.filter(r=>r._g===g && shown(r));
+    return gr.length ? `<div class="og-group">${ogEsc(g)} · ${gr.length}</div><div class="cards">${gr.map(card).join('')}</div>` : '';
+  }).join('');
+  el.innerHTML = `
+    <div class="og-sum"><div class="og-bar">${bar}</div><div class="og-legend">${legend}</div></div>
+    <div class="filters"><span class="filters-label">Filter</span>${chips.map(c=>`<button class="chip${c[0]===ogFilter?' active':''}" data-og="${ogEsc(c[0])}">${ogEsc(c[1])}</button>`).join('')}</div>
+    <div class="section">
+      <div class="section-head"><span class="section-num">§ OG.01</span><h2 class="section-title">Running order</h2><span class="section-count">${rows.length} projects · delivery order</span></div>
+      ${sections || '<p class="og-ref">No project matches this filter.</p>'}
+    </div>${srcLine}${ref}`;
+  el.querySelectorAll('[data-og]').forEach(b=>b.addEventListener('click',()=>{ ogFilter=b.dataset.og; renderOngoing(); }));
 }
 
 function renderFinance(){
